@@ -1,0 +1,123 @@
+{
+ "parmak_izi": "68b1047603a283f0",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:39",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 8,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v3",
+   "ozet": "Sözleşmede yer alan yabancı kur artışı, muacceliyet, çatı onarımı ve sigorta acentesi zorunluluğu maddeleri kanuna aykırı veya kiracı aleyhine ağır riskler taşımaktadır.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan 140 m² mağazadır, giyim satışı yapılacaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Mağazanın kullanım amacı ve alanı sözleşmede açıkça belirtilmiştir.",
+     "dayanak": [
+      "TBK 318"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.04.2027 başlangıçlı ve 12 aylıktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşme süresi olağan şekilde bir yıl olarak belirlenmiştir.",
+     "dayanak": [
+      "TBK 300"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira bedeli aylık 80.000 TL olup avro kurundaki artış oranında her ay güncellenir.",
+     "karar": "gecersiz",
+     "alinti": "avro kurundaki artış oranında her ay güncellenir",
+     "gerekce": "Yabancı para birimi veya endekse endeksleme yapılsa bile kira bedeli bir yıl boyunca artırılamaz ve artış oranları kanuni sınırları aşamaz.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Kira artışının yasal sınırlar içinde ve yıllık olarak uygulanmasını talep et.",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Kiracı, bir taksidi ödemezse dönem sonuna kadarki kiraların tümü muaccel olur.",
+     "karar": "gecersiz",
+     "alinti": "dönem sonuna kadarki kiraların tümü muaccel olur",
+     "gerekce": "Tek bir taksit gecikmesinde tüm yıllık kiranın muacceliyet kazanması kiracı için aşırı ağır bir yüktür.",
+     "dayanak": [
+      "TBK 346"
+     ],
+     "oneri": "Bu muacceliyet şartının sözleşmeden çıkarılmasını veya en azından ihtar süresi tanınmasını iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Güvence bedeli 160.000 TL'dir ve vadeli hesaba yatırılır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Güvence bedeli üç aylık kira sınırını aşmamaktadır ve vadeli hesaba yatırılması yasaya uygundur.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiraya veren, mağazanın çatısını ve ana tesisatını onarmaz; bu işleri kiracı kendi parasıyla yaptırır.",
+     "karar": "gecersiz",
+     "alinti": "Kiraya veren, mağazanın çatısını ve ana tesisatını onarmaz; bu işleri kiracı kendi parasıyla yaptırır.",
+     "gerekce": "Ana yapı ve esaslı onarımlar kiraya verenin yasal sorumluluğudur, bu borç kiracıya devredilemez.",
+     "dayanak": [
+      "TBK 301"
+     ],
+     "oneri": "Esaslı onarımların kiraya verene ait olacağı şekilde maddenin düzeltilmesini iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracı mağazanın günlük temizliğini yapar.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Günlük temizlik gibi olağan kullanım yükümlülükleri kiracıya aittir.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı, işyeri sigortasını yalnızca kiraya verenin ortağı olan acenteden yaptırabilir; aksi hâlde sözleşme devam etmez.",
+     "karar": "gecersiz",
+     "alinti": "sigortasını yalnızca kiraya verenin ortağı olan acenteden yaptırabilir; aksi hâlde sözleşme devam etmez",
+     "gerekce": "Kiracının sigortayı belli bir acenteden yapmaya zorlanması rekabeti kısıtlar ve kiracıya haksız şart yükler.",
+     "dayanak": [
+      "TBK 27"
+     ],
+     "oneri": "Sigortayı dilediği acenteden yaptırabilmesi için bu şartın kaldırılmasını iste.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 6.06,
+   "girdi_token": 968,
+   "cikti_token": 798
+  }
+ ]
+}

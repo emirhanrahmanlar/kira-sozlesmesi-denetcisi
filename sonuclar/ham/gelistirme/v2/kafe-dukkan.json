@@ -1,0 +1,127 @@
+{
+ "parmak_izi": "1cbe9739d2586be7",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T19:51",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v2",
+   "ozet": "İncelediğimiz işyeri kira sözleşmesinde dükkanın satışı halinde sözleşmenin sona ereceğini belirten madde kanuna aykırıdır; ayrıca günlük gecikme cezası oranı da risk taşımaktadır.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Beşiktaş'ta 90 m² dükkândır ve kafe olarak kullanılacaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralanan yerin adresi, metrekaresi ve kullanım amacı net şekilde belirlenmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kira süresi 01.03.2027 tarihinden itibaren iki yıldır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira süresi ve başlangıcı taraflarca anlaşmaya uygun olarak belirlenmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık kira 2.500 USD'dir ve her ayın ilk günü ödenir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedelinin döviz cinsinden kararlaştırılması işyeri kiralarında mümkündür.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Geciken her gün için kiracı aylık kiranın %2'si oranında ceza öder.",
+     "karar": "dikkat",
+     "alinti": "Geciken her gün için kiracı aylık kiranın %2'si oranında ceza öder.",
+     "gerekce": "Günlük %2 oranındaki gecikme cezası yıllık bazda aşırı yüksek olup Türk Borçlar Kanunu'na göre mahkemelerce indirilebilir niteliktedir.",
+     "dayanak": [
+      "TBK 182"
+     ],
+     "oneri": "Bu oranın makul bir seviyeye çekilmesini isteyebilirsiniz.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Dükkân satılırsa sözleşme kendiliğinden sona erer ve kiracı 15 gün içinde tahliye eder.",
+     "karar": "gecersiz",
+     "alinti": "Dükkân satılırsa sözleşme kendiliğinden sona erer ve kiracı 15 gün içinde tahliye eder.",
+     "gerekce": "Mülkiyetin el değiştirmesi sözleşmeyi kendiliğinden sona erdirmez, yeni malik yasal sürelere uymak zorundadır.",
+     "dayanak": [
+      "TBK 310"
+     ],
+     "oneri": "Bu maddenin sözleşmeden çıkarılmasını talep edin.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı, kahve makinesini ve çekirdeğini sözleşme boyunca kiraya verenin belirlediği firmadan satın almak zorundadır.",
+     "karar": "dikkat",
+     "alinti": "Kiracı, kahve makinesini ve çekirdeğini sözleşme boyunca kiraya verenin belirlediği firmadan satın almak zorundadır.",
+     "gerekce": "Bu tür tek taraflı bağlayıcı ticari şartlar rekabet hukuku ve genel işlem koşulları açısından kiracıya aşırı yük getirebilir.",
+     "dayanak": [
+      "TBK 27"
+     ],
+     "oneri": "Bu tedarik zorunluluğunun piyasa fiyatlarıyla uyumlu olmasını isteyin.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracı, işyerinin elektrik ve su giderlerini karşılar.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Elektrik ve su gibi tüketim giderlerinin kiracı tarafından karşılanması olağan bir durumdur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Tabela asılması için gerekli belediye izinlerini kiracı alır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Belediye izinlerinin kiracı tarafından alınması işyeri kiralarında standart bir yükümlülüktür.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı, kiraya verenin yazılı rızası olmadan kira ilişkisini devredemez; kiraya veren haklı sebep olmadan rıza vermekten kaçınamaz.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "İşyeri kiralarında devir yasağı ve haklı sebep şartı kanuna uygundur.",
+     "dayanak": [
+      "TBK 323"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 6.7,
+   "girdi_token": 697,
+   "cikti_token": 778
+  }
+ ]
+}

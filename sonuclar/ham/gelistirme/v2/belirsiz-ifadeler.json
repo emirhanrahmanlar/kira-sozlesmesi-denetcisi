@@ -1,0 +1,123 @@
+{
+ "parmak_izi": "c7eb868fc862bd46",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T19:51",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v2",
+   "ozet": "İncelediğimiz sözleşmede süre, bedel ve demirbaş gibi temel konular uygun görünse de; ev sahibinin tek taraflı kural ekleme yetkisi, doğrudan hızlı tahliye hakkı ve normal eskimeye rağmen boya zorunluluğu getiren maddeleri kanuna aykırı veya risklidir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Eskişehir'deki 2+1 dairedir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralanan taşınmazın adresi ve niteliği net bir şekilde belirtilmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.09.2026 başlangıçlı ve bir yıl sürelidir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşmenin süresi ve başlangıç tarihi açıkça yazılmıştır, yasalara uygundur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira 18.000 TL'dir, her ayın 1'i ile 5'i arasında ödenir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedeli ve ödeme tarihleri taraflar arasında net olarak kararlaştırılmıştır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Kiralanandaki demirbaşlar sağlam teslim edilmiştir, eksik çıkarsa bedeli kiracıdan alınır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Demirbaşların sağlam teslim alındığı ve eksiklerin bedelinin talep edileceği yazmaktadır, bu olağan bir yüktür.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Kiracı makul sayılacak diğer giderleri de karşılar.",
+     "karar": "dikkat",
+     "alinti": "makul sayılacak diğer giderleri de karşılar",
+     "gerekce": "Giderlerin neler olduğu belirsizdir ve bu durum gelecekte anlaşmazlıklara yol açabilir.",
+     "dayanak": [],
+     "oneri": "Makul giderlerin apartman aidatı ve tüketim bedelleri gibi net kalemlerle sınırlandırılmasını isteyebilirsin.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı daireyi yeni boyanmış olarak teslim almıştır; olağan kullanımla eskimiş olsa bile çıkarken bütün daireyi boyatmak zorundadır.",
+     "karar": "gecersiz",
+     "alinti": "olağan kullanımla eskimiş olsa bile çıkarken bütün daireyi boyatmak zorundadır",
+     "gerekce": "Kiracı normal kullanım eskimelerinden sorumlu tutulamaz, bu nedenle olağan eskimeler için boya şartı geçersizdir.",
+     "dayanak": [
+      "TBK 334"
+     ],
+     "oneri": "Maddenin dairenin sadece kiracının kusuruyla oluşan zararlar neticesinde boyatılacağı şeklinde değiştirilmesini talep edebilirsin.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kira ödenmediğinde kiraya veren üç gün içinde kiracıyı tahliye edebilir.",
+     "karar": "gecersiz",
+     "alinti": "üç gün içinde kiracıyı tahliye edebilir",
+     "gerekce": "Kira ödenmediğinde tahliye işlemi sadece mahkeme veya icra yoluyla yapılabilir, ev sahibi doğrudan tahliye edemez.",
+     "dayanak": [
+      "TBK 315"
+     ],
+     "oneri": "Bu maddenin yasal yollara uyulacağını belirtecek şekilde düzenlenmesini isteyebilirsin.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiraya veren gerekli gördüğünde sözleşmeye yeni şartlar ekleyebilir.",
+     "karar": "gecersiz",
+     "alinti": "Kiraya veren gerekli gördüğünde sözleşmeye yeni şartlar ekleyebilir",
+     "gerekce": "Tek taraflı olarak sözleşmeye yeni şartlar eklenmesi hukuken mümkün değildir, sözleşme karşılıklı anlaşmayla değiştirilir.",
+     "dayanak": [],
+     "oneri": "Maddenin tamamen çıkarılmasını veya değişikliklerin ancak tarafların ortak rızasıyla yapılabileceğinin eklenmesini isteyebilirsin.",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı arızaları gecikmeden kiraya verene bildirir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiracının arızaları bildirme yükümlülüğü kanuna uygundur.",
+     "dayanak": [
+      "TBK 317"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 4.69,
+   "girdi_token": 644,
+   "cikti_token": 1011
+  }
+ ]
+}

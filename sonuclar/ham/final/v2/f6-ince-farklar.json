@@ -1,0 +1,130 @@
+{
+ "parmak_izi": "67dacfa18a5ec463",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:38",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v2",
+   "ozet": "İncelenen sözleşmede kira süresi, bedeli ve genel kurallar çoğunlukla uygunken; temerrüt süresi ve demirbaş masraflarının kiracıya yıkılması gibi hukuka aykırı maddeler düzeltilmelidir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan Trabzon'daki 3+1 konuttur.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralanan gayrimenkulün cinsi ve adresi taraflarca anlaşılır şekilde yazılmıştır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Başlangıç 01.03.2027, süre bir yıldır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşme süresi bir yıl olarak belirlenmiş olup yasalara uygundur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira 21.000 TL'dir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedeli açıkça belirtilmiştir ve tarafların anlaşmasına tabidir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Depozito 63.000 TL'dir ve kiracının vadeli tasarruf hesabında, kiraya verenin onayı olmadan çekilmemek üzere tutulur.",
+     "karar": "dikkat",
+     "alinti": "",
+     "gerekce": "Depozitonun üç aylık kira sınırını aşmaması uygun olsa da vadeli hesap ve onay şartı kiracıyı bağlayıcı ve zorlayıcı detaylar içermektedir.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "Depozitonun ortak bir vadeli hesaba yatırılmasını veya üç aylık yasal sınırın aşılmamasını talep edebilirsiniz.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 5,
+     "metin": "Kiracı kirayı ödemezse kiraya veren yazılı olarak otuz gün süre verir; bu sürede de ödenmezse sözleşmeyi feshedebilir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira ödenmediğinde otuz günlük yasal ödeme süresi tanınması kanuna uygundur.",
+     "dayanak": [
+      "TBK 315"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı temerrüde düşerse kiraya veren on gün süre verip sözleşmeyi feshedebilir.",
+     "karar": "gecersiz",
+     "alinti": "Kiracı temerrüde düşerse kiraya veren on gün süre verip sözleşmeyi feshedebilir.",
+     "gerekce": "Konut ve çatılı işyeri kiralarında temerrüt için yasal süre en az otuz gündür, on günlük süre kanuna aykırıdır.",
+     "dayanak": [
+      "TBK 315"
+     ],
+     "oneri": "Sürenin konut kiraları için yasal sınır olan otuz gün olarak düzeltilmesini isteyin.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiraya veren satış için daireyi gezdirmek isterse uygun süre önce kiracıya bildirir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Ev sahibinin evi satmak için gösterme hakkı vardır, uygun bildirim şartı da yerindedir.",
+     "dayanak": [
+      "TBK 319"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Bina dış cephe yenileme ve asansör değişimi bedelleri kiracıdan alınır.",
+     "karar": "gecersiz",
+     "alinti": "Bina dış cephe yenileme ve asansör değişimi bedelleri kiracıdan alınır.",
+     "gerekce": "Dış cephe ve asansör değişimi gibi demirbaş masrafları yapısal ve esaslı onarıma girer, kiracıdan istenemez.",
+     "dayanak": [
+      "TBK 305",
+      "TBK 316"
+     ],
+     "oneri": "Bu masrafların mülk sahibine ait olduğunun maddeye eklenmesini talep edin.",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Evdeki eşyaların durumu taraflarca bilinmektedir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Eşyaların durumu konusunda tarafların mutabık olduğu belirtilmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 5.87,
+   "girdi_token": 646,
+   "cikti_token": 986
+  }
+ ]
+}

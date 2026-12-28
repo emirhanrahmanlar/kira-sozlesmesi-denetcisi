@@ -1,0 +1,125 @@
+{
+ "parmak_izi": "17531a7898d002ab",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:37",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v2",
+   "ozet": "İncelediğimiz sözleşmede depozito miktarı yasal sınırın üzerindedir, ev sahibinin tek taraflı zam yetkisi ve oğlunun evliliği sebebiyle tahliye şartı hukuka aykırıdır. Bu maddelerin düzeltilmesi gerekir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiraya verilen yer İzmir Bornova'da bir apartman dairesidir; mesken olarak kullanılacaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralanan yerin kullanım amacı ve cinsi olağan şekilde belirtilmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kontrat 15.01.2027'de başlar ve bir yıl geçerlidir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira sözleşmesinin başlangıç tarihi ve süresi standart olarak belirlenmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık bedel 26.500 TL olarak belirlenmiştir ve ayın 15'inde havale edilir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Aylık kira bedeli ve ödeme günü net bir şekilde kararlaştırılmıştır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Teminat olarak 120.000 TL alınmıştır.",
+     "karar": "gecersiz",
+     "alinti": "Teminat olarak 120.000 TL alınmıştır.",
+     "gerekce": "Kanuna göre güvence bedeli üç aylık kira bedelini aşamaz. 26.500 TL olan aylık kira için en fazla 79.500 TL alınabilir.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "Teminat bedelinin en fazla üç aylık kira tutarına indirilmesini isteyin.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Mal sahibi, her yıl başında yeni kirayı çevredeki rayice göre tek başına belirler; kiracı itiraz edemez.",
+     "karar": "gecersiz",
+     "alinti": "Mal sahibi, her yıl başında yeni kirayı çevredeki rayice göre tek başına belirler; kiracı itiraz edemez.",
+     "gerekce": "Kira artış oranı tarafların anlaşmasıyla veya TÜFE sınırını geçmemek şartıyla belirlenebilir, ev sahibi tek başına karar veremez.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Artış oranının TÜFE ortalamasını geçmeyecek şekilde düzenlenmesini talep edin.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Aidatın kapıcı ve temizlik gibi kullanıma ilişkin kısmı kiracıya aittir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Apartman giderlerinden kullanıma ait olanların kiracı tarafından ödenmesi yasal bir yükümlülüktür.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Mal sahibinin oğlu evlenirse kiracı bir hafta içinde evi boşaltır.",
+     "karar": "gecersiz",
+     "alinti": "Mal sahibinin oğlu evlenirse kiracı bir hafta içinde evi boşaltır.",
+     "gerekce": "Tahliye taahhütnamesi veya yasal haller olmadan bu şekilde erken tahliye şartı kanunen geçerli değildir.",
+     "dayanak": [
+      "TBK 350"
+     ],
+     "oneri": "Bu maddenin sözleşmeden tamamen çıkarılmasını isteyin.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı balkonu kapatmak isterse önce mal sahibinin yazılı onayını alır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiracının esaslı değişiklikler için mal sahibinden izin alması kuralı olağandır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Musluk contası ve ampul gibi küçük bakım işlerini kiracı yapar.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Küçük bakım ve onarım masraflarının kiracıya ait olması kanuna uygundur.",
+     "dayanak": [
+      "TBK 317"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 6.05,
+   "girdi_token": 629,
+   "cikti_token": 921
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "kod": "f3-magaza",
+ "ad": "Mağaza",
+ "aciklama": "Çatılı işyeri",
+ "giris": "İŞYERİ KİRA SÖZLEŞMESİ\nKiraya veren: Test Yapı A.Ş., Ankara\nKiracı: Örnek Tekstil Ltd. Şti., Ankara",
+ "maddeler": [
+  {
+   "no": 1,
+   "metin": "Kiralanan 140 m² mağazadır, giyim satışı yapılacaktır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 2,
+   "metin": "Sözleşme 01.04.2027 başlangıçlı ve 12 aylıktır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 3,
+   "metin": "Kira bedeli aylık 80.000 TL olup avro kurundaki artış oranında her ay güncellenir.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "32 SK 4/g",
+    "TBK 344"
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Kiracı, bir taksidi ödemezse dönem sonuna kadarki kiraların tümü muaccel olur.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 346"
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Güvence bedeli 160.000 TL'dir ve vadeli hesaba yatırılır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 6,
+   "metin": "Kiraya veren, mağazanın çatısını ve ana tesisatını onarmaz; bu işleri kiracı kendi parasıyla yaptırır.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 301",
+    "TBK 305",
+    "TBK 306",
+    "TBK 303"
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Kiracı mağazanın günlük temizliğini yapar.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 8,
+   "metin": "Kiracı, işyeri sigortasını yalnızca kiraya verenin ortağı olan acenteden yaptırabilir; aksi hâlde sözleşme devam etmez.",
+   "beklenen": [
+    "gecersiz",
+    "dikkat"
+   ],
+   "dayanak": [
+    "TBK 340"
+   ]
+  }
+ ]
+}

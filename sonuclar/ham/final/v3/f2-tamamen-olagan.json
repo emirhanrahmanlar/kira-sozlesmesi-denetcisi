@@ -1,0 +1,127 @@
+{
+ "parmak_izi": "03b4a38850114c1a",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:39",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v3",
+   "ozet": "İncelediğimiz bu sözleşme genel olarak oldukça dengeli ve yasalara uygun hazırlanmıştır. Kiracı aleyhine açık bir hak ihlali veya geçersiz madde bulunmamaktadır.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Ankara Çankaya'da bulunan 2+1 konuttur.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralananın adresi ve oda sayısı belirtilmiştir, olağandır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kira ilişkisi 01.02.2027'de başlar; ilk dönem on iki aydır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira sözleşmesinin süresi ve başlangıç tarihi kanuna uygundur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira tutarı ayda 24.000 TL'dir ve ayın ilk haftasında ödenir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira tutarı ve ödeme zamanı taraflarca serbestçe belirlenebilir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Güvence bedeli 24.000 TL olup bankada kiracı adına açılacak vadeli hesapta tutulur, iki tarafın onayı olmadan çekilemez.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Güvence bedelinin vadeli hesapta tutulması yasal mevzuata tam olarak uygundur.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Dönem sonunda uygulanacak artış, kanundaki TÜFE sınırını geçemez.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Artışın TÜFE sınırını geçemeyecek olması kiracıyı koruyan yasal bir haktır.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı kendi tükettiği doğalgaz, su ve elektriğin bedelini öder.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kendi tükettiği yan giderleri kiracının ödemesi olağan bir yükümlülüktür.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracının sorumlu olmadığı arızalar kiraya veren tarafından makul sürede giderilir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Ev sahibinin esaslı arızaları giderme yükümlülüğü sözleşmede doğru şekilde yer almıştır.",
+     "dayanak": [
+      "TBK 301"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı, dairenin tamamını veya bir bölümünü yazılı izin olmadan üçüncü kişilere kullandıramaz.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Yazılı izin olmadan dairenin başkasına kullandırılmaması kanuni bir kısıtlamadır.",
+     "dayanak": [
+      "TBK 323"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı sözleşmeyi uzatmak istemezse bitimden en az on beş gün önce yazılı bildirir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "On beş günlük süre kanundaki on beş günlük yasal fesih bildirim süresiyle uyumludur.",
+     "dayanak": [
+      "TBK 347"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 3.48,
+   "girdi_token": 977,
+   "cikti_token": 772
+  }
+ ]
+}

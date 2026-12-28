@@ -1,0 +1,116 @@
+{
+ "parmak_izi": "c3efaa33f788baad",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:37",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 8,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v2",
+   "ozet": "İncelediğimiz işyeri kira sözleşmesinde çatı onarımını kiracıya yükleyen ve sigorta seçimini kısıtlayan maddeler kanuna aykırı olduğu için geçersizdir. Ayrıca döviz kuruna endeksli aylık artış ve erken muacceliyet şartları kiracı açısından ciddi riskler barındırmaktadır.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan 140 m² mağazadır, giyim satışı yapılacaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralananın kullanım amacı ve alanı açıkça belirtilmiştir, yasalara uygundur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.04.2027 başlangıçlı ve 12 aylıktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşme süresi olağan bir yıllık süredir ve yasalara aykırı değildir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira bedeli aylık 80.000 TL olup avro kurundaki artış oranında her ay güncellenir.",
+     "karar": "dikkat",
+     "alinti": "avro kurundaki artış oranında her ay güncellenir",
+     "gerekce": "İşyeri kiralarında döviz cinsinden veya dövize endeksli artış yapılabilir ancak her ay güncellenmesi kiracı aleyhine ağır bir risk oluşturur ve tüfenin üst sınırını aşabilir.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Artışın döviz yerine TÜFE oranına göre ve yıllık olarak yapılmasını talep edin.",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Kiracı, bir taksidi ödemezse dönem sonuna kadarki kiraların tümü muaccel olur.",
+     "karar": "dikkat",
+     "alinti": "bir taksidi ödemezse dönem sonuna kadarki kiraların tümü muaccel olur",
+     "gerekce": "Muacceliyet şartı işyeri kiralarında geçerlidir ancak tek bir taksit gecikmesinde tüm yıllık kiranın istenmesi ağır bir cezai şart niteliğindedir.",
+     "dayanak": [
+      "TBK 346"
+     ],
+     "oneri": "Bu sürenin en az iki haklı ihtar veya daha uzun bir gecikme süresi sonrasına bağlanmasını isteyin.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Güvence bedeli 160.000 TL'dir ve vadeli hesaba yatırılır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Güvence bedeli üç aylık kirayı aşmamıştır ve vadeli hesaba yatırılması yasalara uygundur.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiraya veren, mağazanın çatısını ve ana tesisatını onarmaz; bu işleri kiracı kendi parasıyla yaptırır.",
+     "karar": "gecersiz",
+     "alinti": "Kiraya veren, mağazanın çatısını ve ana tesisatını onarmaz; bu işleri kiracı kendi parasıyla yaptırır.",
+     "gerekce": "Ana yapı ve esaslı onarımlar kanunen kiraya verenin yükümlülüğündedir, bu sorumluluğun kiracıya devredilmesi geçersizdir.",
+     "dayanak": [
+      "TBK 301",
+      "TBK 302"
+     ],
+     "oneri": "Çatı ve ana tesisat gibi esaslı onarımların kiraya verene ait olacağı şekilde maddenin düzeltilmesini isteyin.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracı mağazanın günlük temizliğini yapar.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiracının günlük temizlik yapma yükümlülüğü olağan bir kullanım kuralıdır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı, işyeri sigortasını yalnızca kiraya verenin ortağı olan acenteden yaptırabilir; aksi hâlde sözleşme devam etmez.",
+     "karar": "gecersiz",
+     "alinti": "kiraya verenin ortağı olan acenteden yaptırabilir; aksi hâlde sözleşme devam etmez",
+     "gerekce": "Kiracıyı belirli bir sigorta acentesinden hizmet almaya zorlayan bu rekabet ve tercih kısıtlayıcı koşul hukuka aykırıdır.",
+     "dayanak": [],
+     "oneri": "Sigortanın herhangi bir yetkili sigorta şirketinden yaptırılabileceği şeklinde değiştirilmesini talep edin.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 3.18,
+   "girdi_token": 657,
+   "cikti_token": 1019
+  }
+ ]
+}

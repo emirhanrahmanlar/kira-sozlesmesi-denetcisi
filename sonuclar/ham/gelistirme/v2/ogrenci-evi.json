@@ -1,0 +1,157 @@
+{
+ "parmak_izi": "9d73a9dc693ac131",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T19:53",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 11,
+   "maske": {
+    "TELEFON": 1,
+    "TC KİMLİK NO": 1
+   }
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v2",
+   "ozet": "İncelediğimiz sözleşmede kira artış oranı, muacceliyet şartı, ev sahibinin izinsiz eve girmesi ve esaslı onarımların kiracıya yüklenmesi gibi kanuna aykırı maddeler bulunmaktadır. Ayrıca depozito miktarı yasal sınırı aşmaktadır ve elden teslim riski taşımaktadır.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Avcılar'daki 2+1 dairedir ve yalnızca konut olarak kullanılacaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Bu madde evin kullanım amacını konut olarak belirler ve olağan bir düzenlemedir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kira süresi 01.02.2027 tarihinde başlar ve 1 yıldır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Bir yıllık kira süresi kanuna uygundur ve standart bir süredir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık kira 22.000 TL'dir. Kira her ayın 5'ine kadar kiraya verenin banka hesabına yatırılır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedeli ve ödeme tarihi açıkça belirtilmiştir, yasal bir engel yoktur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Kiracı, imza sırasında 88.000 TL depozitoyu kiraya verene elden teslim eder.",
+     "karar": "dikkat",
+     "alinti": "",
+     "gerekce": "Depozitonun elden verilmesi ispat açısından risklidir. Ayrıca depozito üç aylık kirayı aşamaz, burada tam dört aylık kira istenmiştir.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "Ödemeyi banka yoluyla yapın ve depozito tutarını üç aylık kira ile sınırlayın.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 5,
+     "metin": "Yeni kira döneminde kira bedeli TÜFE oranına 10 puan eklenerek artırılır.",
+     "karar": "gecersiz",
+     "alinti": "TÜFE oranına 10 puan eklenerek artırılır",
+     "gerekce": "Kira artışında TÜFE oranına ekleme yapılması kanuni sınırı aşar ve geçersizdir.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Artışın yalnızca bir önceki yılın TÜFE ortalaması ile sınırlı kalmasını isteyin.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı bir ayın kirasını geciktirirse kira yılının kalan bütün aylarının kirası hemen istenebilir hâle gelir.",
+     "karar": "gecersiz",
+     "alinti": "kira yılının kalan bütün aylarının kirası hemen istenebilir hâle gelir",
+     "gerekce": "Muacceliyet kaydı tek bir gecikme için tüm yılı kapsayamaz, kiracı aleyhine ağır bir cezadır.",
+     "dayanak": [
+      "TBK 346"
+     ],
+     "oneri": "Bu maddenin sözleşmeden çıkarılmasını talep edin.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Elektrik, su, doğalgaz ve internet faturaları kiracıya aittir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kullanım giderlerinin kiracıya ait olması olağan bir durumdur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı, işbu sözleşmeyi imzalarken 31.01.2028 tarihinde daireyi boşaltacağını da kabul ve taahhüt etmiştir.",
+     "karar": "dikkat",
+     "alinti": "31.01.2028 tarihinde daireyi boşaltacağını da kabul ve taahhüt etmiştir",
+     "gerekce": "Boş tahliye taahhütnamesi almak için sözleşmeye konulan bu tür tarihler hukuken tartışmalıdır ve baskı unsuru oluşturur.",
+     "dayanak": [
+      "TBK 352"
+     ],
+     "oneri": "Bu taahhüdün sözleşme metninden çıkarılmasını sağlayın.",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı, kiraya verenin yazılı izni olmadan daireyi veya bir odasını başkasına kiraya veremez.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Alt kiralama için ev sahibinin iznini aramak kanuni bir zorunluluktur.",
+     "dayanak": [
+      "TBK 322"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 10,
+     "metin": "Kiraya veren, yedek anahtarı ile dilediği zaman haber vermeksizin daireye girip kontrol yapabilir.",
+     "karar": "gecersiz",
+     "alinti": "haber vermeksizin daireye girip kontrol yapabilir",
+     "gerekce": "Ev sahibinin haber vermeden eve girmesi özel hayatın gizliliğini ihlal eder ve hukuka aykırıdır.",
+     "dayanak": [
+      "TMK 24"
+     ],
+     "oneri": "Kontrollerin ancak makul bir süre önce haber verilerek yapılabileceği şeklinde düzeltilmesini isteyin.",
+     "uyarilar": []
+    },
+    {
+     "no": 11,
+     "metin": "Kombi, tesisat ve çatı dâhil her türlü büyük onarım masrafı kiracıya aittir, kiraya verenden istenemez.",
+     "karar": "gecersiz",
+     "alinti": "her türlü büyük onarım masrafı kiracıya aittir",
+     "gerekce": "Çatı ve tesisat gibi esaslı onarımlar kanunen kiraya verenin sorumluluğundadır, kiracıya yıkılamaz.",
+     "dayanak": [
+      "TBK 305",
+      "TBK 316"
+     ],
+     "oneri": "Büyük onarımların ev sahibine ait olduğunu belirtecek şekilde maddeyi değiştirtin.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 6.74,
+   "girdi_token": 795,
+   "cikti_token": 1225
+  }
+ ]
+}

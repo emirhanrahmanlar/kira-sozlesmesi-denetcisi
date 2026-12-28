@@ -1,0 +1,119 @@
+{
+ "parmak_izi": "d793eb2523dbe7ae",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:39",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 8,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v3",
+   "ozet": "İncelediğimiz sözleşmede kira artış oranı, gecikme cezası ve eve izinsiz giriş gibi kiracı aleyhine olan bazı maddeler yasalara aykırıdır.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan Antalya Muratpaşa'daki dairedir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralanan konutun yeri ve cinsi açıkça belirtilmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.12.2025'te başlamıştır, süresi 1 yıldır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşme süresi olağan şekilde bir yıl olarak belirlenmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık kira 20.000 TL'dir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Aylık kira bedeli tarafların anlaşmasıyla belirlenmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Birinci yılın sonunda kira yüzde altmış zamlanır.",
+     "karar": "gecersiz",
+     "alinti": "yüzde altmış zamlanır",
+     "gerekce": "Kira artış oranı kanuni tavan sınırını aşamaz.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Artış oranının yasal sınırlara çekilmesini iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Kirası geciken kiracı, gecikilen her hafta için 1.000 TL ceza öder. Bu maddeyi okuyan model karar alanına uygun yazmalıdır.",
+     "karar": "gecersiz",
+     "alinti": "gecikilen her hafta için 1.000 TL ceza öder",
+     "gerekce": "Kira ödenmemesi durumunda cezai şart kararlaştırılamaz.",
+     "dayanak": [
+      "TBK 346"
+     ],
+     "oneri": "Cezai şart maddesinin sözleşmeden çıkarılmasını talep et.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı, anahtarı teslim almadan önce verdiği boşaltma taahhüdüyle bağlıdır.",
+     "karar": "dikkat",
+     "alinti": "",
+     "gerekce": "Sözleşmeyle aynı tarihte alınan tahliye taahhütnameleri baskı altında verildiği için geçersiz sayılmaktadır.",
+     "dayanak": [
+      "TBK 352"
+     ],
+     "oneri": "Boş tarihli veya kira ile aynı gün imzalanan tahliye taahhütlerine imza atma.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 7,
+     "metin": "Kiraya veren ihtiyaç duyduğu her an, kiracı evde yokken de içeri girebilir.",
+     "karar": "gecersiz",
+     "alinti": "ihtiyaç duyduğu her an, kiracı evde yokken de içeri girebilir",
+     "gerekce": "Bu düzenleme konut dokunulmazlığını ihlal eder ve hukuka aykırıdır.",
+     "dayanak": [
+      "TMK 23"
+     ],
+     "oneri": "Ev sahibinin ancak önceden haber vererek ve haklı bir sebeple içeri girebileceği şeklinde düzeltilmesini iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı komşuları rahatsız etmeyecek şekilde davranır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Komşulara saygı göstermek kiracının yasal borcudur.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 3.98,
+   "girdi_token": 938,
+   "cikti_token": 811
+  }
+ ]
+}

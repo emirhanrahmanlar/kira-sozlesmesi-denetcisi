@@ -1,0 +1,142 @@
+{
+ "parmak_izi": "fb47d50afeb089f3",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:22",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v1",
+   "ozet": "İncelenen kira sözleşmesinde teminat bedelinin yasal sınırı aşması, kira artışının tek taraflı ve sınırsız belirlenmesi ile sözleşme içine yazılan geçersiz tahliye taahhüdü hukuka aykırı bulunmuştur. Diğer maddeler genel olarak Türk Borçlar Kanunu'na uygundur.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiraya verilen yer İzmir Bornova'da bir apartman dairesidir; mesken olarak kullanılacaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralananın adresi ve kullanım amacının belirtilmesi tarafların hak ve borçlarının kapsamını belirlemek açısından hukuka uygundur.",
+     "dayanak": [
+      "TBK 299"
+     ],
+     "oneri": "Mevcut haliyle hukuka uygun olup herhangi bir değişiklik gerekmemektedir.",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kontrat 15.01.2027'de başlar ve bir yıl geçerlidir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira sözleşmesinin süresinin belirlenmesi kanuna uygundur. Süre bitiminde bildirim şartı gerçekleşmediği sürece sözleşme kendiliğinden uzayacaktır.",
+     "dayanak": [
+      "TBK 347"
+     ],
+     "oneri": "Mevcut haliyle kullanılabilir.",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık bedel 26.500 TL olarak belirlenmiştir ve ayın 15'inde havale edilir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedelinin ve ödeme gününün kararlaştırılması tarafların iradesine uygundur ve geçerlidir.",
+     "dayanak": [
+      "TBK 314"
+     ],
+     "oneri": "Ödemelerin banka yoluyla yapılması ispat kolaylığı açısından uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Teminat olarak 120.000 TL alınmıştır.",
+     "karar": "gecersiz",
+     "alinti": "",
+     "gerekce": "Konut ve çatılı işyeri kiralarında güvence bedeli en fazla üç aylık kira bedeli kadar olabilir. 26.500 TL kira bedeli için üç aylık tutar 79.500 TL'dir. 120.000 TL yasal sınırı aşmaktadır.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "Teminat bedeli en fazla üç aylık kira tutarı olan 79.500 TL'ye düşürülmelidir ve vadeli bir hesaba yatırılmalıdır.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 5,
+     "metin": "Mal sahibi, her yıl başında yeni kirayı çevredeki rayice göre tek başına belirler; kiracı itiraz edemez.",
+     "karar": "gecersiz",
+     "alinti": "",
+     "gerekce": "Kira artış oranı tek taraflı olarak belirlenemez ve TÜFE sınırını aşamaz. Kiracının itiraz edemeyeceğine dair hüküm kanuna aykırıdır.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Madde, kira artışının bir önceki yıldaki TÜFE ortalamasını geçmeyecek şekilde taraflarca belirleneceği şeklinde düzenlenmelidir.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 6,
+     "metin": "Aidatın kapıcı ve temizlik gibi kullanıma ilişkin kısmı kiracıya aittir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Olağan kullanım giderlerinin (aidat, kapıcı, temizlik vb.) kiracı tarafından karşılanması hukuka uygundur.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "Mevcut haliyle hukuka uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Mal sahibinin oğlu evlenirse kiracı bir hafta içinde evi boşaltır.",
+     "karar": "gecersiz",
+     "alinti": "",
+     "gerekce": "Tahliye taahhütnamesi kanunda şekil şartlarına bağlanmıştır. Bu şekilde sözleşme içine konulan tahliye şartları geçersizdir ve kiracıye bir hafta gibi kısa bir süre verilemez.",
+     "dayanak": [
+      "TBK 350",
+      "TBK 352"
+     ],
+     "oneri": "Bu madde tamamen çıkarılmalı, ihtiyaç sebebiyle tahliye yasal prosedürlere ve dava yollarına bağlanmalıdır.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı balkonu kapatmak isterse önce mal sahibinin yazılı onayını alır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralananda esaslı değişiklik yapılabilmesi kiraya verenin yazılı onayına bağlıdır. Bu düzenleme mevzuata uygundur.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "Yazılı onay şartı korunmalıdır.",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Musluk contası ve ampul gibi küçük bakım işlerini kiracı yapar.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralananın olağan kullanımından kaynaklanan küçük onarım ve bakımların kiracıya ait olması hukuka uygundur.",
+     "dayanak": [
+      "TBK 317"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 7.07,
+   "girdi_token": 273,
+   "cikti_token": 1425
+  }
+ ]
+}

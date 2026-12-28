@@ -1,0 +1,135 @@
+{
+ "parmak_izi": "5c7e5e596cdaeef4",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T19:53",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v3",
+   "ozet": "İncelediğimiz sözleşmede tarafların tek taraflı değişiklik yapma hakkı tanıyan, normal yıpranmayı kiracıya yükleyen ve kanun dışı tahliye yetkisi öngören geçersiz maddeler bulunmaktadır. Ayrıca bazı belirsizlikler risk taşımaktadır; bu hususların düzeltilmesi gerekir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Eskişehir'deki 2+1 dairedir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralananın temel bilgilerinin belirtilmesi olağandır.",
+     "dayanak": [
+      "TBK 299"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.09.2026 başlangıçlı ve bir yıl sürelidir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşme süresi ve başlangıç tarihinin belirlenmesi standarttır.",
+     "dayanak": [
+      "TBK 300"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira 18.000 TL'dir, her ayın 1'i ile 5'i arasında ödenir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedeli ve ödeme tarihlerinin kararlaştırılması olağandır.",
+     "dayanak": [
+      "TBK 314"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Kiralanandaki demirbaşlar sağlam teslim edilmiştir, eksik çıkarsa bedeli kiracıdan alınır.",
+     "karar": "dikkat",
+     "alinti": "eksik çıkarsa bedeli kiracıdan alınır",
+     "gerekce": "Demirbaşların listesi ve hangi durumda eksik sayılacağı net değildir.",
+     "dayanak": [
+      "TBK 334"
+     ],
+     "oneri": "Demirbaşların listesinin eklenmesini ve durumunun fotoğraflanmasını iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Kiracı makul sayılacak diğer giderleri de karşılar.",
+     "karar": "dikkat",
+     "alinti": "makul sayılacak diğer giderleri de karşılar",
+     "gerekce": "Hangi giderlerin kiracıya ait olduğu belirsizdir ve tartışma yaratabilir.",
+     "dayanak": [
+      "TBK 341"
+     ],
+     "oneri": "Karşılanacak yan giderlerin (aidat, elektrik vb.) açıkça yazılmasını iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı daireyi yeni boyanmış olarak teslim almıştır; olağan kullanımla eskimiş olsa bile çıkarken bütün daireyi boyatmak zorundadır.",
+     "karar": "gecersiz",
+     "alinti": "olağan kullanımla eskimiş olsa bile çıkarken bütün daireyi boyatmak zorundadır",
+     "gerekce": "Kiracı normal kullanımdan doğan eskime ve yıpranmalardan sorumlu tutulamaz.",
+     "dayanak": [
+      "TBK 334"
+     ],
+     "oneri": "Bu maddenin daireyi teslim aldığın gibi boyalı teslim etme şeklinde düzeltilmesini iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kira ödenmediğinde kiraya veren üç gün içinde kiracıyı tahliye edebilir.",
+     "karar": "gecersiz",
+     "alinti": "üç gün içinde kiracıyı tahliye edebilir",
+     "gerekce": "Kanunen tahliye yetkisi yalnızca mahkemelere ve icra dairelerine aittir.",
+     "dayanak": [
+      "TBK 315"
+     ],
+     "oneri": "Bu maddenin yasal yollara başvurulabileceği şeklinde değiştirilmesini iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiraya veren gerekli gördüğünde sözleşmeye yeni şartlar ekleyebilir.",
+     "karar": "gecersiz",
+     "alinti": "Kiraya veren gerekli gördüğünde sözleşmeye yeni şartlar ekleyebilir",
+     "gerekce": "Tek taraflı olarak sözleşmeye yeni şartlar eklenemez, bu kural hukuka aykırıdır.",
+     "dayanak": [
+      "TBK 27"
+     ],
+     "oneri": "Bu maddenin sözleşmeden tamamen çıkarılmasını talep et.",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı arızaları gecikmeden kiraya verene bildirir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Arızaların zamanında bildirilmesi kiracının yasal yükümlülüğüdür.",
+     "dayanak": [
+      "TBK 318"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 11.26,
+   "girdi_token": 955,
+   "cikti_token": 973
+  }
+ ]
+}

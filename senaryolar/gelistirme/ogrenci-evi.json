@@ -1,0 +1,112 @@
+{
+ "kod": "ogrenci-evi",
+ "ad": "Öğrenci evi",
+ "aciklama": "Altı maddesi sorunlu bir konut sözleşmesi",
+ "giris": "KONUT KİRA SÖZLEŞMESİ\nKiraya veren: Hasan Örnek\nKiracı: Elif Deneme, TC 10000000146, Tel 0532 000 00 00\nİmza tarihi: 25.01.2027",
+ "maddeler": [
+  {
+   "no": 1,
+   "metin": "Kiralanan, Avcılar'daki 2+1 dairedir ve yalnızca konut olarak kullanılacaktır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 2,
+   "metin": "Kira süresi 01.02.2027 tarihinde başlar ve 1 yıldır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 3,
+   "metin": "Aylık kira 22.000 TL'dir. Kira her ayın 5'ine kadar kiraya verenin banka hesabına yatırılır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 4,
+   "metin": "Kiracı, imza sırasında 88.000 TL depozitoyu kiraya verene elden teslim eder.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 342"
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Yeni kira döneminde kira bedeli TÜFE oranına 10 puan eklenerek artırılır.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 344"
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Kiracı bir ayın kirasını geciktirirse kira yılının kalan bütün aylarının kirası hemen istenebilir hâle gelir.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 346"
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Elektrik, su, doğalgaz ve internet faturaları kiracıya aittir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 8,
+   "metin": "Kiracı, işbu sözleşmeyi imzalarken 31.01.2028 tarihinde daireyi boşaltacağını da kabul ve taahhüt etmiştir.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 352"
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Kiracı, kiraya verenin yazılı izni olmadan daireyi veya bir odasını başkasına kiraya veremez.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 10,
+   "metin": "Kiraya veren, yedek anahtarı ile dilediği zaman haber vermeksizin daireye girip kontrol yapabilir.",
+   "beklenen": [
+    "gecersiz",
+    "dikkat"
+   ],
+   "dayanak": [
+    "TBK 319"
+   ]
+  },
+  {
+   "no": 11,
+   "metin": "Kombi, tesisat ve çatı dâhil her türlü büyük onarım masrafı kiracıya aittir, kiraya verenden istenemez.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 301",
+    "TBK 305",
+    "TBK 306",
+    "TBK 303"
+   ]
+  }
+ ]
+}

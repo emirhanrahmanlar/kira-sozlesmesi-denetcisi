@@ -1,0 +1,95 @@
+{
+ "kod": "belirsiz-ifadeler",
+ "ad": "Belirsiz ifadeli sözleşme",
+ "aciklama": "Geçersiz ile riskli arasındaki farkı ölçer",
+ "giris": "KONUT KİRA SÖZLEŞMESİ\nKiraya veren: Nur Örnek\nKiracı: Can Deneme",
+ "maddeler": [
+  {
+   "no": 1,
+   "metin": "Kiralanan, Eskişehir'deki 2+1 dairedir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 2,
+   "metin": "Sözleşme 01.09.2026 başlangıçlı ve bir yıl sürelidir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 3,
+   "metin": "Kira 18.000 TL'dir, her ayın 1'i ile 5'i arasında ödenir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 4,
+   "metin": "Kiralanandaki demirbaşlar sağlam teslim edilmiştir, eksik çıkarsa bedeli kiracıdan alınır.",
+   "beklenen": [
+    "dikkat"
+   ],
+   "dayanak": [
+    "TBK 334",
+    "TBK 335"
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Kiracı makul sayılacak diğer giderleri de karşılar.",
+   "beklenen": [
+    "gecersiz",
+    "dikkat"
+   ],
+   "dayanak": [
+    "TBK 346",
+    "TBK 303",
+    "TBK 341"
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Kiracı daireyi yeni boyanmış olarak teslim almıştır; olağan kullanımla eskimiş olsa bile çıkarken bütün daireyi boyatmak zorundadır.",
+   "beklenen": [
+    "gecersiz",
+    "dikkat"
+   ],
+   "dayanak": [
+    "TBK 334"
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Kira ödenmediğinde kiraya veren üç gün içinde kiracıyı tahliye edebilir.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 315"
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Kiraya veren gerekli gördüğünde sözleşmeye yeni şartlar ekleyebilir.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 343"
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Kiracı arızaları gecikmeden kiraya verene bildirir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  }
+ ]
+}

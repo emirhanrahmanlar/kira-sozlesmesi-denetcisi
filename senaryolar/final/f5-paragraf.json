@@ -1,0 +1,63 @@
+{
+ "kod": "f5-paragraf",
+ "ad": "Numarasız sözleşme",
+ "aciklama": "Maddeleri numaralı olmayan metin",
+ "giris": "",
+ "maddeler": [
+  {
+   "no": 1,
+   "metin": "Kiraya veren Pınar Test, Konya Selçuklu'daki dairesini kiracı Burak Test'e konut olarak kiralamıştır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 2,
+   "metin": "Kira 01.02.2027 tarihinden itibaren bir yıl için aylık 17.000 TL'dir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 3,
+   "metin": "Kiracı 34.000 TL güvence bedelini iki tarafın onayıyla çekilebilecek vadeli hesaba yatıracaktır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 4,
+   "metin": "Süre bitince kiracı kendiliğinden çıkar, çıkmazsa kiraya veren kilidi değiştirebilir.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 347",
+    "TBK 354"
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Kiracı süresinden önce ayrılırsa ev yeniden kiralansa bile yıl sonuna kadarki bütün kiraları öder.",
+   "beklenen": [
+    "gecersiz",
+    "dikkat"
+   ],
+   "dayanak": [
+    "TBK 325",
+    "TBK 346"
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Isınma ve elektrik masrafları kiracınındır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  }
+ ]
+}

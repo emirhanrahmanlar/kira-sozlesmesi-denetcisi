@@ -1,0 +1,135 @@
+{
+ "parmak_izi": "3948e621824b4280",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:38",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v3",
+   "ozet": "İncelediğimiz sözleşmede depozito miktarının yasal sınırı aşması, kira artışının tek taraflı belirlenmesi ve oğlunun evlenmesi durumunda tahliye şartı gibi kiracı aleyhine olan geçersiz maddeler bulunmaktadır. Bu maddelerin düzeltilmesini istemeniz gerekir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiraya verilen yer İzmir Bornova'da bir apartman dairesidir; mesken olarak kullanılacaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralananın yeri ve mesken olarak kullanılacağı açıkça belirtilmiştir.",
+     "dayanak": [
+      "TBK 318"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kontrat 15.01.2027'de başlar ve bir yıl geçerlidir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşme süresi tarafların anlaşmasıyla belirlenmiştir.",
+     "dayanak": [
+      "TBK 300"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık bedel 26.500 TL olarak belirlenmiştir ve ayın 15'inde havale edilir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedeli ve ödeme günü net şekilde kararlaştırılmıştır.",
+     "dayanak": [
+      "TBK 314"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Teminat olarak 120.000 TL alınmıştır.",
+     "karar": "gecersiz",
+     "alinti": "120.000 TL",
+     "gerekce": "Alınan güvence bedeli kanuni sınır olan üç aylık kira bedelini aşmaktadır.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "Güvence bedelinin en fazla üç aylık kira tutarına indirilmesini iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Mal sahibi, her yıl başında yeni kirayı çevredeki rayice göre tek başına belirler; kiracı itiraz edemez.",
+     "karar": "gecersiz",
+     "alinti": "tek başına belirler; kiracı itiraz edemez",
+     "gerekce": "Kira artış oranı kanunla sınırlıdır ve tek taraflı belirlenemez.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Artışın TÜFE ortalamasını geçmeyecek şekilde düzenlenmesini iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Aidatın kapıcı ve temizlik gibi kullanıma ilişkin kısmı kiracıya aittir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Olağan kullanım ve bakım giderlerinin kiracıya yüklenmesi yasaya uygundur.",
+     "dayanak": [
+      "TBK 317"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Mal sahibinin oğlu evlenirse kiracı bir hafta içinde evi boşaltır.",
+     "karar": "gecersiz",
+     "alinti": "mal sahibinin oğlu evlenirse kiracı bir hafta içinde evi boşaltır",
+     "gerekce": "Tahliye taahhütnamesi veya yasal koşullar olmadan bu şekilde erken tahliye şartı geçersizdir.",
+     "dayanak": [
+      "TBK 350"
+     ],
+     "oneri": "Bu maddenin sözleşmeden tamamen çıkarılmasını talep et.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı balkonu kapatmak isterse önce mal sahibinin yazılı onayını alır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Esaslı değişiklikler için mal sahibinin yazılı onayı aranması olağandır.",
+     "dayanak": [
+      "TBK 321"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Musluk contası ve ampul gibi küçük bakım işlerini kiracı yapar.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Küçük onarımların kiracı tarafından yapılması kanuna uygundur.",
+     "dayanak": [
+      "TBK 317"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 4.47,
+   "girdi_token": 940,
+   "cikti_token": 889
+  }
+ ]
+}

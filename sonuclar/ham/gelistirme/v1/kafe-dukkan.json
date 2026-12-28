@@ -1,0 +1,138 @@
+{
+ "parmak_izi": "d62f90fe4b716158",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T19:51",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v1",
+   "ozet": "İnceleme sonucunda sözleşmenin bazı maddelerinin Türk Borçlar Kanunu'na ve ilgili mevzuata aykırı olduğu tespit edilmiştir. Özellikle gecikme cezası (Madde 4) ve taşınmazın satışı halinde sözleşmenin sona ereceği yönündeki kural (Madde 5) geçersiz niteliktedir. Dövizle ödeme ve tedarikçi kısıtlaması ise dikkat gerektirmektedir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Beşiktaş'ta 90 m² dükkândır ve kafe olarak kullanılacaktır.",
+     "karar": "uygun",
+     "alinti": "Kiralanan, Beşiktaş'ta 90 m² dükkândır ve kafe olarak kullanılacaktır.",
+     "gerekce": "Kiralananın adresi ve kullanım amacı açıkça belirtilmiştir. İşyeri kira sözleşmeleri için yasalara uygundur.",
+     "dayanak": [
+      "TBK 299"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kira süresi 01.03.2027 tarihinden itibaren iki yıldır.",
+     "karar": "uygun",
+     "alinti": "Kira süresi 01.03.2027 tarihinden itibaren iki yıldır.",
+     "gerekce": "Kira süresi net bir şekilde belirlenmiştir ve tarafların iradesine uygundur.",
+     "dayanak": [
+      "TBK 300"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık kira 2.500 USD'dir ve her ayın ilk günü ödenir.",
+     "karar": "dikkat",
+     "alinti": "Aylık kira 2.500 USD'dir ve her ayın ilk günü ödenir.",
+     "gerekce": "Taraflar döviz cinsinden kira bedeli kararlaştırabilir; ancak 5 yıllık süre dolmadıkça döviz artırılamaz ve Türk Parasını Koruma Hakkında Kanun'a dikkat edilmelidir.",
+     "dayanak": [
+      "TBK 344",
+      "32 SK 4/g"
+     ],
+     "oneri": "Ödeme günleri ve döviz kuru dalgalanmalarına karşı tarafların anlaşması netleştirilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Geciken her gün için kiracı aylık kiranın %2'si oranında ceza öder.",
+     "karar": "gecersiz",
+     "alinti": "Geciken her gün için kiracı aylık kiranın %2'si oranında ceza öder.",
+     "gerekce": "Günlük %2 oranındaki gecikme cezası yıllık bazda aşırı yüksek (fahiş) olduğundan mahkemelerce tenkis edilebilir veya Borçlar Kanunu'na aykırı görülebilir.",
+     "dayanak": [
+      "TBK 182",
+      "TBK 346"
+     ],
+     "oneri": "Ceza oranı yasal sınırlar çerçevesinde makul bir seviyeye indirilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Dükkân satılırsa sözleşme kendiliğinden sona erer ve kiracı 15 gün içinde tahliye eder.",
+     "karar": "gecersiz",
+     "alinti": "Dükkân satılırsa sözleşme kendiliğinden sona erer ve kiracı 15 gün içinde tahliye eder.",
+     "gerekce": "Gayrimenkulün satılması durumunda sözleşmenin kendiliğinden sona ereceğine ilişkin hüküm, Türk Borçlar Kanunu'nun kiracıyı koruyan devir hükümlerine aykırıdır.",
+     "dayanak": [
+      "TBK 310"
+     ],
+     "oneri": "Bu madde sözleşmeden çıkarılmalı, yasal mülkiyetin değişmesi kuralları geçerli kabul edilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı, kahve makinesini ve çekirdeğini sözleşme boyunca kiraya verenin belirlediği firmadan satın almak zorundadır.",
+     "karar": "dikkat",
+     "alinti": "Kiracı, kahve makinesini ve çekirdeğini sözleşme boyunca kiraya verenin belirlediği firmadan satın almak zorundadır.",
+     "gerekce": "Bu hüküm rekabet hukukuna ve genel işlem koşullarına aykırılık teşkil edebilir, kiracının ticari özgürlüğünü aşırı kısıtlar.",
+     "dayanak": [
+      "TBK 20",
+      "4054 sayılı Rekabetin Korunması Hakkında Kanun"
+     ],
+     "oneri": "Maddenin kapsamı daraltılmalı veya rekabet kurallarına uygun hale getirilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracı, işyerinin elektrik ve su giderlerini karşılar.",
+     "karar": "uygun",
+     "alinti": "Kiracı, işyerinin elektrik ve su giderlerini karşılar.",
+     "gerekce": "Yan giderlerin kiracı tarafından karşılanmasında hukuki bir engel bulunmamaktadır.",
+     "dayanak": [
+      "TBK 314"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Tabela asılması için gerekli belediye izinlerini kiracı alır.",
+     "karar": "uygun",
+     "alinti": "Tabela asılması için gerekli belediye izinlerini kiracı alır.",
+     "gerekce": "İzinlerin alınması sorumluluğunun kiracıya yüklenmesinde hukuka aykırılık yoktur.",
+     "dayanak": [
+      "TBK 27"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı, kiraya verenin yazılı rızası olmadan kira ilişkisini devredemez; kiraya veren haklı sebep olmadan rıza vermekten kaçınamaz.",
+     "karar": "uygun",
+     "alinti": "Kiracı, kiraya verenin yazılı rızası olmadan kira ilişkisini devredemez; kiraya veren haklı sebep olmadan rıza vermekten kaçınamaz.",
+     "gerekce": "İşyeri kiralarında devir yasağı kuraldır ve haklı sebep olmadıkça rızadan kaçınılamayacağı yönündeki dengeli düzenleme yasaya uygundur.",
+     "dayanak": [
+      "TBK 323"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 6.01,
+   "girdi_token": 341,
+   "cikti_token": 1473
+  }
+ ]
+}

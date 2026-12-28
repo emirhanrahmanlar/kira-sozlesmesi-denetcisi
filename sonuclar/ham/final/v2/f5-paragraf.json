@@ -1,0 +1,93 @@
+{
+ "parmak_izi": "020d92f17b030d13",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:38",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 6,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v2",
+   "ozet": "Sözleşmedeki genel kural ve bedeller uygun görünmekle birlikte, erken tahliye ve süre bitimindeki tahliye yöntemleriyle ilgili maddeler yasalara aykırı hükümler içermektedir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiraya veren Pınar Test, Konya Selçuklu'daki dairesini kiracı Burak Test'e konut olarak kiralamıştır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Tarafların kimlik bilgileri ve taşınmazın adresi olağan şekilde belirtilmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kira 01.02.2027 tarihinden itibaren bir yıl için aylık 17.000 TL'dir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira başlangıç tarihi ve bedeli açıkça yazılmıştır, bir sakınca yoktur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kiracı 34.000 TL güvence bedelini iki tarafın onayıyla çekilebilecek vadeli hesaba yatıracaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Depozito üç aylık kira sınırını aşmamaktadır ve vadeli hesapta tutulması yasalara uygundur.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Süre bitince kiracı kendiliğinden çıkar, çıkmazsa kiraya veren kilidi değiştirebilir.",
+     "karar": "gecersiz",
+     "alinti": "Süre bitince kiracı kendiliğinden çıkar, çıkmazsa kiraya veren kilidi değiştirebilir.",
+     "gerekce": "Sözleşme süresi bitse bile ev sahibinin kiracıyı zorla çıkarma veya kilidi değiştirme hakkı yoktur, tahliye için dava açması gerekir.",
+     "dayanak": [
+      "TBK 347"
+     ],
+     "oneri": "Kilidi değiştirebilir ibaresinin sözleşmeden çıkarılmasını isteyebilirsiniz.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Kiracı süresinden önce ayrılırsa ev yeniden kiralansa bile yıl sonuna kadarki bütün kiraları öder.",
+     "karar": "gecersiz",
+     "alinti": "Kiracı süresinden önce ayrılırsa ev yeniden kiralansa bile yıl sonuna kadarki bütün kiraları öder.",
+     "gerekce": "Kiracı erken ayrıldığında ev sahibi yeni kiracı bulursa, eski kiracının sorumluluğu makul süreyle sınırlıdır; tüm yılın talep edilmesi cezai şart oluşturur.",
+     "dayanak": [
+      "TBK 325"
+     ],
+     "oneri": "Bu maddenin ev sahibinin yeni kiracı bulması durumunda sorumluluğun sona ereceği şekilde güncellenmesini talep edin.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Isınma ve elektrik masrafları kiracınındır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Normal kullanımda ısınma ve elektrik gibi yan giderlerin kiracıya ait olması olağandır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 2.6,
+   "girdi_token": 568,
+   "cikti_token": 711
+  }
+ ]
+}

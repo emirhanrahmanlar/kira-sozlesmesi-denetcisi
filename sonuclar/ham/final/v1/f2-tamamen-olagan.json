@@ -1,0 +1,143 @@
+{
+ "parmak_izi": "450f79491d347cbf",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:30",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v1",
+   "ozet": "İncelenen konut kira sözleşmesi genel olarak Türk Borçlar Kanunu'nun zorunlu hükümlerine ve kiracı lehine olan dengelere uygun olarak hazırlanmıştır. Kanuna açıkça aykırı veya geçersiz kılınacak herhangi bir madde tespit edilmemiş olup, bazı maddelerin daha net ifadelerle detaylandırılması tavsiye edilmiştir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Ankara Çankaya'da bulunan 2+1 konuttur.",
+     "karar": "dikkat",
+     "alinti": "",
+     "gerekce": "Kiralananın adresi ve niteliği genel hatlarıyla belirtilmiştir ancak tapu bilgileri ve daire numarası gibi detayların eklenmesi ileride yaşanabilecek uyuşmazlıkları önlemek adına daha sağlıklı olacaktır.",
+     "dayanak": [
+      "TBK 2"
+     ],
+     "oneri": "Maddeye daire numarası ve tapu bilgileri eklenmelidir.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 2,
+     "metin": "Kira ilişkisi 01.02.2027'de başlar; ilk dönem on iki aydır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira sözleşmesinin başlangıç tarihi ve süresi net bir şekilde belirtilmiştir. Kanuna aykırı bir yönü bulunmamaktadır.",
+     "dayanak": [
+      "TBK 300"
+     ],
+     "oneri": "Mevcut haliyle hukuka uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira tutarı ayda 24.000 TL'dir ve ayın ilk haftasında ödenir.",
+     "karar": "dikkat",
+     "alinti": "",
+     "gerekce": "Kira bedeli taraflarca serbestçe belirlenmiştir. 'ayın ilk haftası' ifadesi yerine net bir gün (örneğin ayın 4. gününe kadar) belirtilmesi ödeme gecikmelerinde temerrüt hesabını kolaylaştırır.",
+     "dayanak": [
+      "TBK 27",
+      "TBK 314"
+     ],
+     "oneri": "Ödeme tarihi 'ayın en geç 4. günü akşamına kadar' şeklinde somutlaştırılabilir.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 4,
+     "metin": "Güvence bedeli 24.000 TL olup bankada kiracı adına açılacak vadeli hesapta tutulur, iki tarafın onayı olmadan çekilemez.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Güvence bedelinin (depozito) kanuni üst sınırı olan 3 aylık kira bedelini aşmadığı (24.000 TL) ve ortak hesapta tutulmasının öngörüldüğü görülmektedir. Bu düzenleme kiracıyı koruyan ve kanuna uygun bir maddedir.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "Mevcut haliyle yasalara tamamen uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Dönem sonunda uygulanacak artış, kanundaki TÜFE sınırını geçemez.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Konut kiralarında kira artış oranı tavanı yasal olarak TÜFE (on yıllık ortalamalara göre) ile sınırlandırılmıştır. Bu maddenin bu sınıra uyması hukuka uygundur.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Mevcut haliyle yasalara uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı kendi tükettiği doğalgaz, su ve elektriğin bedelini öder.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Yan giderlerin (aidat, elektrik, su, doğalgaz vb.) kiracı tarafından ödeneceği kuralı konut kiralarında olağan bir durumdur ve hukuka aykırılık teşkil etmez.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracının sorumlu olmadığı arızalar kiraya veren tarafından makul sürede giderilir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiraya verenin onarım borcuna uygun bir maddedir. 'Makul süre' ifadesi yasal mevzuatla uyumludur.",
+     "dayanak": [
+      "TBK 305",
+      "TBK 306"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı, dairenin tamamını veya bir bölümünü yazılı izin olmadan üçüncü kişilere kullandıramaz.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Konut kiralarında alt kiralama veya kullanım hakkını başkasına devir kiraya verenin yazılı onayına bağlıdır. Madde bu kuralı tekrarlamaktadır.",
+     "dayanak": [
+      "TBK 322"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı sözleşmeyi uzatmak istemezse bitimden en az on beş gün önce yazılı bildirir.",
+     "karar": "dikkat",
+     "alinti": "",
+     "gerekce": "Konut ve çatılı işyeri kiralarında kiracının sözleşmeyi feshedebilmesi için bildirim süresi kanunen en az 15 gün değil, sözleşme süresinin bitiminden en az 15 gün önce yazılı olarak bildirim yapması gerekliliği konut kiralarında bazen karışıklık yaratabilir ancak genel hükümler açısından 15 günlük süre kiracı lehine veya kanuni süreye uygun kabul edilebilir. Ancak konut kiralarında fesih bildirim süresi genel olarak sözleşmenin bitiminden en az 15 gün önce kiraya verene bildirilmesini şart koşar.",
+     "dayanak": [
+      "TBK 347"
+     ],
+     "oneri": "Süre 15 gün olarak belirlenmiş olup geçerlidir, ancak uygulamanın aksamaması için bildirim süresinin ispatı açısından noter veya iadeli taahhütlü posta vurgusu eklenebilir.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 7.71,
+   "girdi_token": 310,
+   "cikti_token": 1600
+  }
+ ]
+}

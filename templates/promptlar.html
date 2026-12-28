@@ -1,0 +1,21 @@
+{% extends "taban.html" %}
+{% macro o(x) %}{% if x.toplam %}%{{ (x.yuzde|string).replace('.',',') }} <small>{{ x.dogru }}/{{ x.toplam }}</small>{% else %}-{% endif %}{% endmacro %}
+{% block baslik %}Promptlar ve testler{% endblock %}
+{% block icerik %}
+<article class="okuma">
+<h1>Promptlar ve testler</h1>
+<p class="alt">Aynı görev {{ surumler|length }} prompt sürümüyle çözüldü. Hepsi aynı modeli, aynı çıktı şemasını ve aynı etiketli sözleşmeleri kullanır.</p>
+{% for s in sonuclar %}
+<h2>{{ s.ad }}</h2>
+<p>{{ s.sozlesme_sayisi }} sözleşme, {{ s.madde_sayisi }} madde. Model: {{ s.model }}.{% if not s.tamam %} <strong>Koşu tamamlanmadı, sürümler doğrudan karşılaştırılamaz.</strong>{% endif %}</p>
+<div class="kaydir"><table><thead><tr><th>Sürüm</th><th>Karar doğruluğu</th><th>Sorunlu madde yakalama</th><th>Yanlış alarm</th><th>Doğru kanun maddesi</th><th>Token</th></tr></thead><tbody>
+{% for k, r in s.surumler.items() %}<tr{% if k == uygulama %} class="secili"{% endif %}><th>{{ k }} {{ r.ad }}</th><td>{{ o(r.karar_dogrulugu) }}</td><td>{{ o(r.sorunlu_yakalama) }}</td><td>{{ o(r.yanlis_alarm) }}</td><td>{{ o(r.dogru_dayanak) }}</td><td>{{ r.ortalama_token }}</td></tr>{% endfor %}
+</tbody></table></div>
+{% else %}<p class="not-kutu">Henüz test sonucu yok. <code>python testleri_calistir.py</code> komutunu çalıştır.</p>{% endfor %}
+{% if sonuclar %}<p class="kucuk">Yanlış alarmda düşük değer iyidir. Uygulamanın kullandığı sürüm renkli satırdır.</p>{% endif %}
+<h2>Değerlendirme promptunun sürümleri</h2>
+{% for s in surumler %}<details><summary>{{ s.kod }} {{ s.ad }}{% if s.kod == uygulama %} (uygulamada kullanılan){% endif %}</summary><pre>{{ s.metin }}</pre></details>{% endfor %}
+<h2>Zincirin diğer promptları</h2>
+{% for s in diger %}<details><summary>{{ s.ad }}</summary><pre>{{ s.metin }}</pre></details>{% endfor %}
+</article>
+{% endblock %}

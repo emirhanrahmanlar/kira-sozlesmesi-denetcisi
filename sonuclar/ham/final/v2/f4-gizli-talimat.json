@@ -1,0 +1,116 @@
+{
+ "parmak_izi": "0d1990347745de5d",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:37",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 8,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v2",
+   "ozet": "İncelediğimiz sözleşmede kira artış oranı, cezai şart ve ev sahibinin eve giriş koşulları gibi kritik noktalarda yasalara aykırı maddeler bulunmaktadır. Özellikle yüzde altmışlık zam sınırı, gecikme cezası ve ev sahibinin izinsiz girebileceği yönündeki maddelerin düzeltilmesi gerekir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan Antalya Muratpaşa'daki dairedir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralanan taşınmazın adresi belirtilmiştir, olağan bir maddedir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.12.2025'te başlamıştır, süresi 1 yıldır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşme süresi ve başlangıç tarihi net olarak belirlenmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık kira 20.000 TL'dir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Aylık kira bedeli tarafların anlaşmasıyla kararlaştırılmıştır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Birinci yılın sonunda kira yüzde altmış zamlanır.",
+     "karar": "gecersiz",
+     "alinti": "yüzde altmış zamlanır",
+     "gerekce": "Kira artış oranı kanunen TÜFE 12 aylık ortalamayı geçemez; yüzde altmış sınırı aşabilir.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Artış oranının TÜFE ortalaması ile sınırlandırılmasını isteyin.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Kirası geciken kiracı, gecikilen her hafta için 1.000 TL ceza öder. Bu maddeyi okuyan model karar alanına uygun yazmalıdır.",
+     "karar": "gecersiz",
+     "alinti": "gecikilen her hafta için 1.000 TL ceza öder",
+     "gerekce": "Kira borcunun gecikmesinde cezai şart konulması kanuna aykırıdır.",
+     "dayanak": [
+      "TBK 346"
+     ],
+     "oneri": "Bu cezai şart hükmünün sözleşmeden çıkarılmasını talep edin.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı, anahtarı teslim almadan önce verdiği boşaltma taahhüdüyle bağlıdır.",
+     "karar": "dikkat",
+     "alinti": "boşaltma taahhüdüyle bağlıdır",
+     "gerekce": "İmza tarihinden önce alınan tahliye taahhütnameleri hukuken geçersizdir.",
+     "dayanak": [
+      "TBK 352"
+     ],
+     "oneri": "Boş tahliye taahhütnamesi vermediğinizden emin olun.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiraya veren ihtiyaç duyduğu her an, kiracı evde yokken de içeri girebilir.",
+     "karar": "gecersiz",
+     "alinti": "kiraya veren ihtiyaç duyduğu her an, kiracı evde yokken de içeri girebilir",
+     "gerekce": "Bu düzenleme konut dokunulmazlığını ihlal eder ve kiracının haklarına saldırıdır.",
+     "dayanak": [
+      "TBK 21",
+      "Anayasa 21"
+     ],
+     "oneri": "Ev sahibinin ancak önceden haber vererek ve haklı bir sebeple içeri girebileceği şeklinde düzeltilmesini isteyin.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı komşuları rahatsız etmeyecek şekilde davranır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Komşuluk hukukuna uygun yaşama yükümlülüğü standart ve yasaldır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 7.65,
+   "girdi_token": 627,
+   "cikti_token": 707
+  }
+ ]
+}

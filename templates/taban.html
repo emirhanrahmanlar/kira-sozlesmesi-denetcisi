@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% block baslik %}Kira Sözleşmesi Denetçisi{% endblock %}</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='5' y='2' width='22' height='28' fill='%23fff' stroke='%2318253a' stroke-width='2'/><path d='M9 10h14M9 22h9' stroke='%2318253a' stroke-width='2'/><path d='M9 16h14' stroke='%23b8233a' stroke-width='3'/></svg>">
+<link rel="stylesheet" href="/static/stil.css">
+</head>
+<body>
+<header class="ust"><a class="marka" href="/">Kira Sözleşmesi Denetçisi</a><nav><a href="/promptlar">Promptlar ve testler</a></nav></header>
+<main>{% block icerik %}{% endblock %}</main>
+<footer>Bu araç bilgilendirme amaçlıdır, hukuki danışmanlık yerine geçmez. Önemli bir karar öncesinde avukata veya baronun adli yardım bürosuna danış.</footer>
+{% block betik %}{% endblock %}
+</body>
+</html>

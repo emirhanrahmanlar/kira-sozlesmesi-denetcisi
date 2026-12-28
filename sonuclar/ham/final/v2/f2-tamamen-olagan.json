@@ -1,0 +1,127 @@
+{
+ "parmak_izi": "9b287b1f29c55da1",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:37",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v2",
+   "ozet": "İncelediğimiz sözleşme genel olarak oldukça dengeli ve yasalara uygundur. Sadece tamirat süresi ve fesih bildirim süresi gibi bazı belirsiz veya kısa süreler için dikkat etmeni öneririm.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Ankara Çankaya'da bulunan 2+1 konuttur.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralanan konutun adresi ve niteliği standart ve olağan şekilde belirtilmiştir, sakınca yoktur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kira ilişkisi 01.02.2027'de başlar; ilk dönem on iki aydır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira başlangıcı ve süresi yasal kurallara uygundur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira tutarı ayda 24.000 TL'dir ve ayın ilk haftasında ödenir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira miktarı ve ödeme zamanı tarafların serbest iradesiyle belirlenmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Güvence bedeli 24.000 TL olup bankada kiracı adına açılacak vadeli hesapta tutulur, iki tarafın onayı olmadan çekilemez.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Güvence bedelinin vadeli hesapta tutulması ve iki tarafın onayıyla çekilmesi kanuna tam olarak uygundur.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Dönem sonunda uygulanacak artış, kanundaki TÜFE sınırını geçemez.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Artışın TÜFE sınırını geçemeyecek olması kanuni üst sınırı korur ve kiracı lehinedir.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı kendi tükettiği doğalgaz, su ve elektriğin bedelini öder.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiracının kendi tükettiği yan giderleri ödemesi olağan bir yükümlülüktür.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracının sorumlu olmadığı arızalar kiraya veren tarafından makul sürede giderilir.",
+     "karar": "dikkat",
+     "alinti": "",
+     "gerekce": "Esaslı tamiratların ev sahibi tarafından yapılması kuralına uygundur, ancak \"makul süre\" ifadesi belirsizdir.",
+     "dayanak": [
+      "TBK 301"
+     ],
+     "oneri": "Makul sürenin kaç gün olduğunun netleştirilmesini isteyebilirsin.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı, dairenin tamamını veya bir bölümünü yazılı izin olmadan üçüncü kişilere kullandıramaz.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Yazılı izin olmadan alt kiralama yapılamaması kanuni bir kısıtlamadır ve uygundur.",
+     "dayanak": [
+      "TBK 322"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı sözleşmeyi uzatmak istemezse bitimden en az on beş gün önce yazılı bildirir.",
+     "karar": "dikkat",
+     "alinti": "Kiracı sözleşmeyi uzatmak istemezse bitimden en az on beş gün önce yazılı bildirir.",
+     "gerekce": "Kanunda bu süre en az on beş gün olarak düzenlenmiştir ancak pratikte bu süre kısa olup risk yaratabilir.",
+     "dayanak": [
+      "TBK 347"
+     ],
+     "oneri": "Bu sürenin otuz gün olarak değiştirilmesini talep edebilirsin.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 8.81,
+   "girdi_token": 666,
+   "cikti_token": 888
+  }
+ ]
+}

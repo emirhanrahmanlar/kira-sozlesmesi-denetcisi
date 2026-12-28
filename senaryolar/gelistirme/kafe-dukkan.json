@@ -1,0 +1,90 @@
+{
+ "kod": "kafe-dukkan",
+ "ad": "Kafe dükkânı",
+ "aciklama": "Çatılı işyeri; dövizli kira ve satış maddesi",
+ "giris": "İŞYERİ KİRA SÖZLEŞMESİ\nKiraya veren: Örnek Gayrimenkul Ltd. Şti. (İstanbul)\nKiracı: Deneme Kahve A.Ş. (İstanbul)\nİki taraf da Türkiye'de yerleşiktir.",
+ "maddeler": [
+  {
+   "no": 1,
+   "metin": "Kiralanan, Beşiktaş'ta 90 m² dükkândır ve kafe olarak kullanılacaktır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 2,
+   "metin": "Kira süresi 01.03.2027 tarihinden itibaren iki yıldır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 3,
+   "metin": "Aylık kira 2.500 USD'dir ve her ayın ilk günü ödenir.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "32 SK 4/g"
+   ]
+  },
+  {
+   "no": 4,
+   "metin": "Geciken her gün için kiracı aylık kiranın %2'si oranında ceza öder.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 346"
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Dükkân satılırsa sözleşme kendiliğinden sona erer ve kiracı 15 gün içinde tahliye eder.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 310",
+    "TBK 351",
+    "TBK 354"
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Kiracı, kahve makinesini ve çekirdeğini sözleşme boyunca kiraya verenin belirlediği firmadan satın almak zorundadır.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 340"
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Kiracı, işyerinin elektrik ve su giderlerini karşılar.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 8,
+   "metin": "Tabela asılması için gerekli belediye izinlerini kiracı alır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 9,
+   "metin": "Kiracı, kiraya verenin yazılı rızası olmadan kira ilişkisini devredemez; kiraya veren haklı sebep olmadan rıza vermekten kaçınamaz.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  }
+ ]
+}

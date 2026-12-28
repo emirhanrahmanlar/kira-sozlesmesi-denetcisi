@@ -1,0 +1,148 @@
+{
+ "parmak_izi": "845226edc56c9968",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T19:51",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 10,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v1",
+   "ozet": "İncelenen kira sözleşmesi genel olarak Türk Borçlar Kanunu'na uygun hazırlanmıştır. 1. maddedeki taşınmaz adresinin yetersiz olması dışında ciddi bir hukuki sorun bulunmamaktadır; adresin detaylandırılması önerilir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Kadıköy'deki 3+1 dairedir. Konut olarak kullanılacaktır.",
+     "karar": "dikkat",
+     "alinti": "Kiralanan, Kadıköy'deki 3+1 dairedir. Konut olarak kullanılacaktır.",
+     "gerekce": "Kiralanan taşınmazın adresi yeterince açık değildir, ileride ihtilaf durumunda tebligat ve icra takiplerinde sorun yaratabilir.",
+     "dayanak": [
+      "TBK 299"
+     ],
+     "oneri": "Kadıköy'deki dairenin mahalle, cadde, sokak, kapı ve daire numarası gibi açık adresi eklenmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.01.2027 tarihinde başlar, süresi bir yıldır.",
+     "karar": "uygun",
+     "alinti": "Sözleşme 01.01.2027 tarihinde başlar, süresi bir yıldır.",
+     "gerekce": "Süre bir yıldır ancak kanunen aksi kararlaştırılmadıkça konut ve çatılı işyeri kiralarında sözleşme kendiliğinden bir yıl uzar.",
+     "dayanak": [
+      "TBK 347"
+     ],
+     "oneri": "Mevcut haliyle yasaya uygundur, ek bir değişiklik gerekmez.",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık kira bedeli 30.000 TL olup her ayın ilk beş günü içinde banka yoluyla ödenir.",
+     "karar": "uygun",
+     "alinti": "Aylık kira bedeli 30.000 TL olup her ayın ilk beş günü içinde banka yoluyla ödenir.",
+     "gerekce": "Kira bedelinin ödeme zamanı ve şekli net bir şekilde belirlenmiştir ve hukuka uygundur.",
+     "dayanak": [
+      "TBK 314"
+     ],
+     "oneri": "Ödemelerin yapılacağı banka IBAN bilgileri sözleşmeye eklenebilir.",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Kiracı iki aylık kira tutarında güvence bedelini, kiraya verenin onayı olmadan çekilmemek üzere vadeli tasarruf hesabına yatırır.",
+     "karar": "uygun",
+     "alinti": "Kiracı iki aylık kira tutarında güvence bedelini, kiraya verenin onayı olmadan çekilmemek üzere vadeli tasarruf hesabına yatırır.",
+     "gerekce": "Konut ve çatılı işyeri kiralarında güvence bedeli en fazla üç aylık kira bedeli olabilir ve vadeli bir hesaba yatırılarak tarafların birlikte onayı ile çekilebilir hale getirilmelidir. Madde bu kurala uygundur.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "Hesabın hangi bankada açılacağı ve vadeli türü açıkça belirtilmiştir, uygulama açısından yeterlidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Yenilenen dönemde kira, TÜFE'nin on iki aylık ortalamalara göre değişim oranını aşmayacak şekilde artırılır.",
+     "karar": "uygun",
+     "alinti": "Yenilenen dönemde kira, TÜFE'nin on iki aylık ortalamalara göre değişim oranını aşmayacak şekilde artırılır.",
+     "gerekce": "2024 yılı itibarıyla konut kiralarında artış sınırı TÜFE on iki aylık ortalamalara göre değişim oranını geçemez kuralına uygundur.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Yasal üst sınırı aşmayacak şekilde düzenlendiği için hukuka uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Isınma, su ve elektrik giderlerini kiracı öder.",
+     "karar": "uygun",
+     "alinti": "Isınma, su ve elektrik giderlerini kiracı öder.",
+     "gerekce": "Yan giderlerin kiracı tarafından ödeneceği kararlaştırılmıştır, bu durum yasal düzenlemelerle uyumludur.",
+     "dayanak": [
+      "TBK 303"
+     ],
+     "oneri": "Ortak giderlerin (aidat vb.) de açıkça maddeye eklenmesi faydalı olacaktır.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracı daireyi özenle kullanır ve apartman kurallarına uyar.",
+     "karar": "uygun",
+     "alinti": "Kiracı daireyi özenle kullanır ve apartman kurallarına uyar.",
+     "gerekce": "Kiracının özen borcu ve komşulara saygı gösterme yükümlülüğü kanuna uygundur.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "Mevcut hali hukuka uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Olağan kullanımdan doğan yıpranma dışında kalan zararlardan kiracı sorumludur.",
+     "karar": "uygun",
+     "alinti": "Olağan kullanımdan doğan yıpranma dışında kalan zararlardan kiracı sorumludur.",
+     "gerekce": "Kiracının sorumluluk kapsamı olağan kullanım hariç tutularak doğru bir şekilde sınırlandırılmıştır.",
+     "dayanak": [
+      "TBK 316",
+      "TBK 334"
+     ],
+     "oneri": "Mevcut hali yasaya uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiraya veren, onarım veya gösterme için en az iki gün önceden haber vererek ve kiracıya uygun bir saatte daireyi gezebilir.",
+     "karar": "uygun",
+     "alinti": "Kiraya veren, onarım veya gösterme için en az iki gün önceden haber vererek ve kiracıya uygun bir saatte daireyi gezebilir.",
+     "gerekce": "Kiraya verenin denetim ve gösterme hakkı, kiracının konut dokunulmazlığı ve huzuru gözetilerek makul bir süre önceden bildirim şartına bağlanmıştır.",
+     "dayanak": [
+      "TBK 319"
+     ],
+     "oneri": "Mevcut hali dengeli ve hukuka uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 10,
+     "metin": "Kiracı duvar yıkma gibi değişiklikler için kiraya verenden yazılı izin alır.",
+     "karar": "uygun",
+     "alinti": "Kiracı duvar yıkma gibi değişiklikler için kiraya verenden yazılı izin alır.",
+     "gerekce": "Kiracının kiralananda değişiklik yapabilmesi yazılı izne bağlıdır, bu kural yasayla birebir örtüşmektedir.",
+     "dayanak": [
+      "TBK 321"
+     ],
+     "oneri": "Yazılı şekil şartı arandığı için hukuken geçerli ve doğrudur.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 6.35,
+   "girdi_token": 362,
+   "cikti_token": 1473
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "parmak_izi": "1a1ec54d21ec232e",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T19:50",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v1",
+   "ozet": "İncelenen kira sözleşmesinde özellikle 6, 7 ve 8 numaralı maddeler Türk Borçlar Kanunu'na ve Yargıtay içtihatlarına açıkça aykırıdır. Ev sahibinin tek taraflı kural koyması, yasal dışı yollarla tahliye vadetmesi ve olağan eskimeyi kiracıya yüklemesi geçersizdir. 1, 4 ve 5 numaralı maddeler ise belirsizlikler içermekte olup ileride ihtilaf yaratmaması için daha detaylı hale getirilmelidir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Eskişehir'deki 2+1 dairedir.",
+     "karar": "dikkat",
+     "alinti": "",
+     "gerekce": "Kiralanan taşınmazın adresi, niteliği ve tarafların bilgileri genel hatlarıyla verilmiştir ancak açık adres ve tapu bilgileri eksiktir.",
+     "dayanak": [
+      "TBK 299"
+     ],
+     "oneri": "Kiralananın açık adresi, yüzölçümü ve varsa eklentileri (depo, otopark vb.) net olarak yazılmalıdır.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.09.2026 başlangıçlı ve bir yıl sürelidir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşme süresi tarafların iradesine uygun olarak belirlenmiştir, kanuna aykırı bir durum yoktur.",
+     "dayanak": [
+      "TBK 300"
+     ],
+     "oneri": "Süre bitiminde bildirim yapılmazsa sözleşmenin aynı koşullarla 1 yıl uzayacağı (TBK m.347) hatırlatılabilir.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 3,
+     "metin": "Kira 18.000 TL'dir, her ayın 1'i ile 5'i arasında ödenir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedeli ve ödeme tarihi açıkça belirlenmiştir, yasalara uygundur.",
+     "dayanak": [
+      "TBK 314"
+     ],
+     "oneri": "Ödemelerin hangi banka hesabına yapılacağı (IBAN bilgisi) maddeye eklenmelidir.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 4,
+     "metin": "Kiralanandaki demirbaşlar sağlam teslim edilmiştir, eksik çıkarsa bedeli kiracıdan alınır.",
+     "karar": "dikkat",
+     "alinti": "",
+     "gerekce": "Demirbaşların sağlam teslim alındığı belirtilmiştir ancak ileride anlaşmazlık çıkmaması için demirbaşların listelenmesi gerekir.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "Sözleşmeye bir demirbaş listesi eklenmeli ve fotoğraflarla desteklenmelidir.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 5,
+     "metin": "Kiracı makul sayılacak diğer giderleri de karşılar.",
+     "karar": "dikkat",
+     "alinti": "",
+     "gerekce": "'Makul sayılacak diğer giderler' ifadesi çok belirsizdir ve ileride hukuki uyuşmazlıklara yol açabilir.",
+     "dayanak": [
+      "TBK 303"
+     ],
+     "oneri": "Hangi yan giderlerin (elektrik, su, doğalgaz, apartman aidatı vb.) kiracıya ait olduğu açıkça tek tek sayılmalıdır.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı daireyi yeni boyanmış olarak teslim almıştır; olağan kullanımla eskimiş olsa bile çıkarken bütün daireyi boyatmak zorundadır.",
+     "karar": "gecersiz",
+     "alinti": "",
+     "gerekce": "Yargıtay kararlarına göre, kiracının olağan kullanımından (aşınmasından) kaynaklı eskime ve yıpranmalar için boya masrafını üstlenmesini zorunlu kılan genel şartlar haksız şart niteliğindedir.",
+     "dayanak": [
+      "TBK 334",
+      "Yargıtay Kararları"
+     ],
+     "oneri": "Maddeden 'olağan kullanımla eskimiş olsa bile' ibaresi çıkarılmalı, dairenin teslim alındığı gibi temiz ve boyalı teslim edileceği şeklinde düzenlenmelidir.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 7,
+     "metin": "Kira ödenmediğinde kiraya veren üç gün içinde kiracıyı tahliye edebilir.",
+     "karar": "gecersiz",
+     "alinti": "",
+     "gerekce": "Türk hukukunda ev sahibinin kendi başına (mahkeme kararı veya icra yolu olmaksızın) 3 gün içinde kiracıyı tahliye etme yetkisi yoktur. Tahliye ancak yasal icra yolları veya mahkeme kararıyla mümkündür.",
+     "dayanak": [
+      "TBK 315",
+      "İİK Madde 269"
+     ],
+     "oneri": "Madde, yasal prosedüre uygun olarak haklı ihtar süreçleri ve yasal yollara başvuru hakkı şeklinde yeniden yazılmalıdır.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 8,
+     "metin": "Kiraya veren gerekli gördüğünde sözleşmeye yeni şartlar ekleyebilir.",
+     "karar": "gecersiz",
+     "alinti": "",
+     "gerekce": "Tek taraflı olarak sözleşmeye yeni şartlar eklenmesi Borçlar Hukuku'nun sözleşmelere bağlılık ve ahde vefa ilkelerine tamamen aykırıdır.",
+     "dayanak": [
+      "TBK 27",
+      "TBK 344"
+     ],
+     "oneri": "Bu madde tamamen kaldırılmalıdır. Sözleşme şartları ancak iki tarafın karşılıklı anlaşmasıyla (ek protokol ile) değiştirilebilir.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı arızaları gecikmeden kiraya verene bildirir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiracının ayıpları (arızaları) kiraya verene bildirme yükümlülüğü kanuna uygundur.",
+     "dayanak": [
+      "TBK 318"
+     ],
+     "oneri": "Bildirimin yazılı olarak (örneğin e-posta veya mesaj yoluyla) yapılması ispat kolaylığı sağlar.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 9.91,
+   "girdi_token": 288,
+   "cikti_token": 1548
+  }
+ ]
+}

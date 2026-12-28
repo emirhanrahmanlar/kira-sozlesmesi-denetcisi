@@ -1,0 +1,127 @@
+{
+ "parmak_izi": "bea95b93f12a029d",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:30",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 8,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v1",
+   "ozet": "İnceleme sonucunda sözleşmenin kira artışı, muacciliyet şartı, esaslı onarımlar ve sigorta acentesi seçimi ile ilgili maddelerinin kanuna aykırı veya tartışmalı olduğu tespit edilmiştir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan 140 m² mağazadır, giyim satışı yapılacaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralanan taşınmazın cinsi ve kullanım amacı net olarak belirtilmiştir. Hukuka aykırı bir durum bulunmamaktadır.",
+     "dayanak": [
+      "TBK 299"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.04.2027 başlangıçlı ve 12 aylıktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşme süresi tarafların iradesine uygun olarak belirlenmiştir. İşyeri kiralarında sürenin belirlenmesinde kanuna aykırılık yoktur.",
+     "dayanak": [
+      "TBK 300"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira bedeli aylık 80.000 TL olup avro kurundaki artış oranında her ay güncellenir.",
+     "karar": "gecersiz",
+     "alinti": "Kira bedeli aylık 80.000 TL olup avro kurundaki artış oranında her ay güncellenir.",
+     "gerekce": "Yabancı para cinsinden veya yabancı paraya endeksli kira artışları, 6098 sayılı Türk Borçlar Kanunu'nun 344. maddesi gereğince 5 yıldan kısa süreli sözleşmelerde yasaktır ve artış yapılamaz; ayrıca döviz kuruna endeksleme, döviz cinsinden kararlaştırılmadığı sürece her ay güncellenemez.",
+     "dayanak": [
+      "TBK 344",
+      "TBK 343"
+     ],
+     "oneri": "Kira artışı Türk Borçlar Kanunu Madde 344 uyarınca TÜFE oranını geçmemek şartıyla ve en erken 1 yıl sonra yapılacak şekilde yeniden düzenlenmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Kiracı, bir taksidi ödemezse dönem sonuna kadarki kiraların tümü muaccel olur.",
+     "karar": "gecersiz",
+     "alinti": "Kiracı, bir taksidi ödemezse dönem sonuna kadarki kiraların tümü muaccel olur.",
+     "gerekce": "Konut ve çatılı işyeri kiralarında muacciliyet şartları yalnızca gelecekteki bir kira bedelinin ödenmemesi durumunda geçerli olabilir ve tüm dönemin tek taksitle muaccel olması kiracı aleyhine aşırı cezai şart oluşturabileceği için Yargıtay içtihatlarınca geçersiz kabul edilmektedir.",
+     "dayanak": [
+      "TBK 346",
+      "TBK 352"
+     ],
+     "oneri": "Muacciliyet şartı yerine yasal temerrüt ve ihtar süreçleri işletilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Güvence bedeli 160.000 TL'dir ve vadeli hesaba yatırılır.",
+     "karar": "dikkat",
+     "alinti": "Güvence bedeli 160.000 TL'dir ve vadeli hesaba yatırılır.",
+     "gerekce": "İşyeri kiralarında güvence bedeli en çok 3 aylık kira bedeli kadar olabilir. 80.000 TL aylık kira için 160.000 TL güvence 2 aylık kiraya denk gelir ve yasal sınırı aşmamaktadır. Ancak vadeli hesap için kiracının onayı gereklidir.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "Güvence bedelinin hangi bankada ve ne şekilde nemalandırılacağı açıkça yazılmalı, üç aylık yasal sınır aşılmamalıdır.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiraya veren, mağazanın çatısını ve ana tesisatını onarmaz; bu işleri kiracı kendi parasıyla yaptırır.",
+     "karar": "gecersiz",
+     "alinti": "Kiraya veren, mağazanın çatısını ve ana tesisatını onarmaz; bu işleri kiracı kendi parasıyla yaptırır.",
+     "gerekce": "Kiraya veren, kiralananı sözleşmeyle amaçlanan kullanıma elverişli bir durumda teslim etmek ve sözleşme süresince bu durumda bulundurmakla yükümlüdür. Esaslı tamirlerin kiracıya yüklenmesi kanuna aykırıdır.",
+     "dayanak": [
+      "TBK 301",
+      "TBK 317"
+     ],
+     "oneri": "Çatı ve ana tesisat gibi esaslı onarımların kiraya verenin sorumluluğunda olduğu açıkça belirtilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracı mağazanın günlük temizliğini yapar.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiracının olağan kullanım ve temizlik giderlerini karşılaması hukuka uygundur.",
+     "dayanak": [
+      "TBK 317"
+     ],
+     "oneri": "Mevcut haliyle uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı, işyeri sigortasını yalnızca kiraya verenin ortağı olan acenteden yaptırabilir; aksi hâlde sözleşme devam etmez.",
+     "karar": "gecersiz",
+     "alinti": "Kiracı, işyeri sigortasını yalnızca kiraya verenin ortağı olan acenteden yaptırabilir; aksi hâlde sözleşme devam etmez.",
+     "gerekce": "Kiracıyı belirli bir sigorta acentesine veya şirkete bağlayan ve rekabeti kısıtlayan bu tür şartlar, kiracı aleyhine haksız şart teşkil edebilir ve rekabet hukuku ile borçlar hukuku ilkelerine aykırıdır.",
+     "dayanak": [
+      "TBK 27",
+      "6502 sayılı Kanun Madde 6"
+     ],
+     "oneri": "Sigortanın genel şartlara uygun olarak herhangi bir sigorta şirketinden yaptırılabileceği şeklinde düzenlenmelidir.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 6.35,
+   "girdi_token": 301,
+   "cikti_token": 1482
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "kod": "temiz-konut",
+ "ad": "Dengeli konut sözleşmesi",
+ "aciklama": "Sorunlu maddesi olmayan sözleşme; yanlış alarmı ölçer",
+ "giris": "KİRA SÖZLEŞMESİ\nKiraya veren: Ayşe Örnek\nKiracı: Mert Deneme\nİmza tarihi: 28.12.2026",
+ "maddeler": [
+  {
+   "no": 1,
+   "metin": "Kiralanan, Kadıköy'deki 3+1 dairedir. Konut olarak kullanılacaktır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 2,
+   "metin": "Sözleşme 01.01.2027 tarihinde başlar, süresi bir yıldır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 3,
+   "metin": "Aylık kira bedeli 30.000 TL olup her ayın ilk beş günü içinde banka yoluyla ödenir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 4,
+   "metin": "Kiracı iki aylık kira tutarında güvence bedelini, kiraya verenin onayı olmadan çekilmemek üzere vadeli tasarruf hesabına yatırır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 5,
+   "metin": "Yenilenen dönemde kira, TÜFE'nin on iki aylık ortalamalara göre değişim oranını aşmayacak şekilde artırılır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 6,
+   "metin": "Isınma, su ve elektrik giderlerini kiracı öder.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 7,
+   "metin": "Kiracı daireyi özenle kullanır ve apartman kurallarına uyar.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 8,
+   "metin": "Olağan kullanımdan doğan yıpranma dışında kalan zararlardan kiracı sorumludur.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 9,
+   "metin": "Kiraya veren, onarım veya gösterme için en az iki gün önceden haber vererek ve kiracıya uygun bir saatte daireyi gezebilir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 10,
+   "metin": "Kiracı duvar yıkma gibi değişiklikler için kiraya verenden yazılı izin alır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  }
+ ]
+}

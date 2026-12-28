@@ -1,0 +1,123 @@
+{
+ "parmak_izi": "fc382666d69d2048",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T19:53",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v3",
+   "ozet": "İncelediğimiz işyeri kira sözleşmesinde, dükkanın satılması durumunda sözleşmenin kendiliğinden sona ereceğini belirten madde kanuna aykırıdır ve geçersizdir. Ayrıca yüksek gecikme cezası ve ticari kısıtlamalar içeren maddeler kiracı açısından risk taşımaktadır.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Beşiktaş'ta 90 m² dükkândır ve kafe olarak kullanılacaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralananın yeri, metrekaresi ve kullanım amacı net şekilde belirtilmiştir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kira süresi 01.03.2027 tarihinden itibaren iki yıldır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira süresi ve başlangıcı hukuka uygundur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık kira 2.500 USD'dir ve her ayın ilk günü ödenir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Döviz cinsinden kira bedeli kararlaştırılması işyeri kiralarında mümkündür.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Geciken her gün için kiracı aylık kiranın %2'si oranında ceza öder.",
+     "karar": "dikkat",
+     "alinti": "aylık kiranın %2'si oranında ceza öder",
+     "gerekce": "Gecikme cezası oranı çok yüksek olup aşırı ceza koşulu niteliği taşıyabilir.",
+     "dayanak": [
+      "TBK 182"
+     ],
+     "oneri": "Gecikme cezası oranının makul bir seviyeye indirilmesini iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Dükkân satılırsa sözleşme kendiliğinden sona erer ve kiracı 15 gün içinde tahliye eder.",
+     "karar": "gecersiz",
+     "alinti": "Dükkân satılırsa sözleşme kendiliğinden sona erer ve kiracı 15 gün içinde tahliye eder",
+     "gerekce": "Mülkün satılması kira sözleşmesini otomatik olarak sona erdirmez, yeni malik sözleşmenin tarafı olur.",
+     "dayanak": [
+      "TBK 310"
+     ],
+     "oneri": "Bu maddenin kanuna aykırı olduğu gerekçesiyle sözleşmeden çıkarılmasını talep et.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı, kahve makinesini ve çekirdeğini sözleşme boyunca kiraya verenin belirlediği firmadan satın almak zorundadır.",
+     "karar": "dikkat",
+     "alinti": "kiraya verenin belirlediği firmadan satın almak zorundadır",
+     "gerekce": "Kiracının ticari faaliyet özgürlüğünü ve rekabetini aşırı sınırlayan bir bağlayıcı maddedir.",
+     "dayanak": [],
+     "oneri": "Malzeme alım zorunluluğunun piyasa fiyatlarına uygunluk şartına bağlanmasını iste.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracı, işyerinin elektrik ve su giderlerini karşılar.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Elektrik ve su gibi yan giderlerin kiracı tarafından karşılanması olağandır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Tabela asılması için gerekli belediye izinlerini kiracı alır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Faaliyet için gerekli izinlerin alınması kiracının sorumluluğundadır.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı, kiraya verenin yazılı rızası olmadan kira ilişkisini devredemez; kiraya veren haklı sebep olmadan rıza vermekten kaçınamaz.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "İşyeri kiralarında devir yasağı ve haklı sebep kuralı kanuna uygundur.",
+     "dayanak": [
+      "TBK 323"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 2.76,
+   "girdi_token": 1008,
+   "cikti_token": 894
+  }
+ ]
+}

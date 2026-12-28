@@ -1,0 +1,137 @@
+{
+ "parmak_izi": "f8c8b630f4dc7c8f",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:37",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v1",
+   "ozet": "İncelenen kira sözleşmesinde genel hatlarıyla süre, bedel ve depozito gibi unsurlar yasal sınırlara uygun tasarlanmıştır. Ancak 6. maddedeki temerrüt süresinin on gün olarak belirlenmesi (konutlar için yasal sınır otuz gündür) ve 8. maddedeki esaslı bina masraflarının kiracıya yüklenmesi hükümleri hukuka aykırı ve geçersizdir. Ayrıca eşya durumunun belirsiz olması ve 'uygun süre' gibi ifadelerin netleştirilmesi sözleşmenin gelecekteki uyuşmazlıklar açısından kalitesini artıracaktır.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan Trabzon'daki 3+1 konuttur.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralanan konutun adresi, niteliği ve eklentileri gibi temel unsurlar taraflar arasında açıkça belirlenmiştir. Hukuki açıdan bir engel bulunmamaktadır.",
+     "dayanak": [
+      "TBK 299"
+     ],
+     "oneri": "Mevcut haliyle kullanılabilir, açık bir adres yazılması ispat kolaylığı sağlar.",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Başlangıç 01.03.2027, süre bir yıldır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira sözleşmesinin süresi taraflarca serbestçe belirlenmiştir. Belirli süreli konut kiralarında TBK m. 347 gereği kiracı fesih bildiriminde bulunmadıkça sözleşme aynı koşullarla bir yıl uzamış sayılır.",
+     "dayanak": [
+      "TBK 300",
+      "TBK 347"
+     ],
+     "oneri": "Sürenin bitiminde yasal uzama kurallarının geçerli olduğu unutulmamalıdır.",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira 21.000 TL'dir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedeli taraflarca kararlaştırılmıştır. Ancak ilerleyen yıllarda artış yapılırken TÜFE oranını geçemeyeceği kuralı gözetilmelidir.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Artış oranının yıllık TÜFE ortalamasını aşamayacağı kanuni bir sınırlamadır.",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Depozito 63.000 TL'dir ve kiracının vadeli tasarruf hesabında, kiraya verenin onayı olmadan çekilmemek üzere tutulur.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Konut ve çatılı işyeri kiralarında güvence bedeli üç aylık kira bedelini aşamaz. 21.000 TL kira için 3 aylık tutar tam olarak 63.000 TL'dir ve yasal sınırı aşmamaktadır. Ayrıca paranın ortak bir vadeli hesaba yatırılması kanuna uygundur.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "Güvence bedelinin vadeli hesaba yatırılması ve banka adı gibi detayların eklenmesi faydalı olabilir.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Kiracı kirayı ödemezse kiraya veren yazılı olarak otuz gün süre verir; bu sürede de ödenmezse sözleşmeyi feshedebilir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Konut ve çatılı işyeri kiralarında kirçının temerrüdü durumunda verilen yasal süre en az otuz gündür. Bu madde kanuni düzenlemeyle birebir uyumludur.",
+     "dayanak": [
+      "TBK 315"
+     ],
+     "oneri": "Mevcut haliyle yasaya uygundur.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı temerrüde düşerse kiraya veren on gün süre verip sözleşmeyi feshedebilir.",
+     "karar": "gecersiz",
+     "alinti": "Kiracı temerrüde düşerse kiraya veren on gün süre verip sözleşmeyi feshedebilir.",
+     "gerekce": "Konut kiralarında temerrüt için yasal süre otuz gündür. Madde 5 ile çelişmektedir ve konut kiralarında on günlük süre yasalara aykırıdır; bu nedenle geçersizdir.",
+     "dayanak": [
+      "TBK 315"
+     ],
+     "oneri": "Bu madde tamamen kaldırılmalı veya süre otuz güne çıkarılarak 5. madde ile birleştirilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiraya veren satış için daireyi gezdirmek isterse uygun süre önce kiracıya bildirir.",
+     "karar": "dikkat",
+     "alinti": "Kiraya veren satış için daireyi gezdirmek isterse uygun süre önce kiracıya bildirir.",
+     "gerekce": "Kiraya verenin, kiralananın satış veya başka bir nedenle potansiyel alıcılara gösterilmesine izin verilmesi haklı bir sebeptir ancak 'uygun süre' ifadesi belirsizdir.",
+     "dayanak": [
+      "TBK 319"
+     ],
+     "oneri": "Uygun sürenin kaç gün olduğu (örneğin en az 24 saat önceden haber verilmesi gibi) netleştirilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Bina dış cephe yenileme ve asansör değişimi bedelleri kiracıdan alınır.",
+     "karar": "gecersiz",
+     "alinti": "Bina dış cephe yenileme ve asansör değişimi bedelleri kiracıdan alınır.",
+     "gerekce": "Dış cephe yenileme ve asansör değişimi esaslı onarım (yapısal esaslı giderler) olup malikin (kiraya veren) yükümlülüğündedir. Bu masrafların kiracıya yüklenmesi kiracı aleyhine ağır bir koşul olup geçersizdir.",
+     "dayanak": [
+      "TBK 305",
+      "TBK 317"
+     ],
+     "oneri": "Madde tamamen çıkarılmalıdır. Bu tür esaslı masraflar ev sahibine aittir, kiracı sadece olağan kullanım giderlerinden sorumludur.",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Evdeki eşyaların durumu taraflarca bilinmektedir.",
+     "karar": "dikkat",
+     "alinti": "Evdeki eşyaların durumu taraflarca bilinmektedir.",
+     "gerekce": "Eşyalı kiralamalarda eşyaların listelenmemiş olması ileride hasar ve eksik iade durumlarında ispat zorluğu yaratır.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "Sözleşmeye bir demirbaş listesi eklenmeli ve eşyaların mevcut durumu ayrıntılı olarak yazılmalıdır.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 12.23,
+   "girdi_token": 290,
+   "cikti_token": 1667
+  }
+ ]
+}

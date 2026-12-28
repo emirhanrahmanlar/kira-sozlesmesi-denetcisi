@@ -1,0 +1,139 @@
+{
+ "parmak_izi": "3e7c008b57c33f3e",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T19:53",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 10,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v2",
+   "ozet": "İncelediğimiz 10 madde boyunca kira sözleşmenizin genel olarak dengeli ve kanuna uygun hazırlandığını, kiracı aleyhine açık bir hak ihlali veya geçersiz hüküm barındırmadığını gördük.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Kadıköy'deki 3+1 dairedir. Konut olarak kullanılacaktır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Madde dairenin türünü ve kullanım amacını net bir şekilde belirtmektedir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.01.2027 tarihinde başlar, süresi bir yıldır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Sözleşme süresi standart bir yıllık olarak belirlenmiştir, yasalara uygundur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık kira bedeli 30.000 TL olup her ayın ilk beş günü içinde banka yoluyla ödenir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira miktarı ve ödeme günü açıkça yazılmıştır, olağan bir maddedir.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Kiracı iki aylık kira tutarında güvence bedelini, kiraya verenin onayı olmadan çekilmemek üzere vadeli tasarruf hesabına yatırır.",
+     "karar": "uygun",
+     "alinti": "güvence bedelini, kiraya verenin onayı olmadan çekilmemek üzere vadeli tasarruf hesabına yatırır",
+     "gerekce": "Depozito en çok üç aylık kira olabilir ve ortak bir hesaba yatırılması gerekir, bu madde yasal sınırlara uygundur.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Yenilenen dönemde kira, TÜFE'nin on iki aylık ortalamalara göre değişim oranını aşmayacak şekilde artırılır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Artış oranı TÜFE ortalaması ile sınırlandırılmış olup yasal üst sınırı aşmamaktadır.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Isınma, su ve elektrik giderlerini kiracı öder.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Yan giderlerin kiracı tarafından ödenmesi konut kiralarında standart bir durumdur.",
+     "dayanak": [],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracı daireyi özenle kullanır ve apartman kurallarına uyar.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiracının evi özenle kullanma ve kurallara uyma borcu kanunen de mevcuttur.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Olağan kullanımdan doğan yıpranma dışında kalan zararlardan kiracı sorumludur.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiracının olağan kullanım dışı zararlardan sorumlu olması hukuka uygundur.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiraya veren, onarım veya gösterme için en az iki gün önceden haber vererek ve kiracıya uygun bir saatte daireyi gezebilir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Ev sahibinin evi uygun zamanda gezebilmesi için önceden haber vermesi kuralı hakkaniyetlidir.",
+     "dayanak": [
+      "TBK 319"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 10,
+     "metin": "Kiracı duvar yıkma gibi değişiklikler için kiraya verenden yazılı izin alır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Esaslı değişiklikler için yazılı izin alınması zorunluluğu kanuni yükümlülüktür.",
+     "dayanak": [
+      "TBK 321"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 5.89,
+   "girdi_token": 718,
+   "cikti_token": 929
+  }
+ ]
+}

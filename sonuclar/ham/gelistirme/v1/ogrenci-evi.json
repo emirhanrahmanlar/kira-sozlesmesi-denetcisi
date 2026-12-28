@@ -1,0 +1,165 @@
+{
+ "parmak_izi": "b50fa4eac6df8c0b",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T19:51",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 11,
+   "maske": {
+    "TELEFON": 1,
+    "TC KİMLİK NO": 1
+   }
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v1",
+   "ozet": "İncelenen 11 maddelik kira sözleşmesinde depozito miktarı, TÜFE dışı artış oranı, muacceliyet şartı, eş zamanlı tahliye taahhüdü, habersiz konut denetimi ve büyük onarımların kiracıya yüklenmesi gibi kanuna açıkça aykırı hükümler bulunmaktadır. Bu yönleriyle sözleşmenin birçok maddesi geçersizdir ve taraflar arasında ileride hukuki uyuşmazlıklara yol açma potansiyeli yüksektir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Avcılar'daki 2+1 dairedir ve yalnızca konut olarak kullanılacaktır.",
+     "karar": "uygun",
+     "alinti": "Kiralanan, Avcılar'daki 2+1 dairedir ve yalnızca konut olarak kullanılacaktır.",
+     "gerekce": "Kiralananın kullanım amacının konut olarak sınırlandırılması yasalara uygundur ve konut kiralarında yaygın bir kısıtlamadır.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "Maddenin mevcut haliyle kalmasında sakınca yoktur.",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kira süresi 01.02.2027 tarihinde başlar ve 1 yıldır.",
+     "karar": "uygun",
+     "alinti": "Kira süresi 01.02.2027 tarihinde başlar ve 1 yıldır.",
+     "gerekce": "Bir yıllık kira süresi tayin edilmesinde hukuki bir engel bulunmamaktadır.",
+     "dayanak": [
+      "TBK 300"
+     ],
+     "oneri": "Maddenin mevcut haliyle kalmasında sakınca yoktur.",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık kira 22.000 TL'dir. Kira her ayın 5'ine kadar kiraya verenin banka hesabına yatırılır.",
+     "karar": "uygun",
+     "alinti": "Aylık kira 22.000 TL'dir. Kira her ayın 5'ine kadar kiraya verenin banka hesabına yatırılır.",
+     "gerekce": "Kira bedelinin ve ödeme gününün net olarak belirlenmesi, ayrıca banka hesabının gösterilmesi hem ispat kolaylığı sağlar hem de hukuka uygundur.",
+     "dayanak": [
+      "TBK 314"
+     ],
+     "oneri": "Maddenin mevcut haliyle kalmasında sakınca yoktur.",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Kiracı, imza sırasında 88.000 TL depozitoyu kiraya verene elden teslim eder.",
+     "karar": "gecersiz",
+     "alinti": "Kiracı, imza sırasında 88.000 TL depozitoyu kiraya verene elden teslim eder.",
+     "gerekce": "Güvence bedeli (depozito) en çok üç aylık kira bedelini aşamaz. Belirtilen tutar 4 aylık kiraya denk geldiği için üst sınırı aşmaktadır ve elden teslim yerine bankaya vadeli hesap olarak yatırılması gerekir.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "Depozito tutarı en fazla 3 aylık kira olan 66.000 TL'ye düşürülmeli ve paranın elden verilmesi yerine ortak bir vadeli hesapta bloke edilmesi şartı eklenmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Yeni kira döneminde kira bedeli TÜFE oranına 10 puan eklenerek artırılır.",
+     "karar": "gecersiz",
+     "alinti": "Yeni kira döneminde kira bedeli TÜFE oranına 10 puan eklenerek artırılır.",
+     "gerekce": "Konut ve çatılı işyeri kiralarında sözleşmelerdeki artış oranları bir önceki yılın TÜFE ortalamasını geçemez. TÜFE'ye eklenen puanlar geçersizdir.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Artış oranı sadece bir önceki yılın TÜFE ortalaması ile sınırlandırılmalıdır.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı bir ayın kirasını geciktirirse kira yılının kalan bütün aylarının kirası hemen istenebilir hâle gelir.",
+     "karar": "gecersiz",
+     "alinti": "Kiracı bir ayın kirasını geciktirirse kira yılının kalan bütün aylarının kirası hemen istenebilir hâle gelir.",
+     "gerekce": "Kira sözleşmelerinde muacceliyet şartı (tüm borcun birden muaccel olması) konut kiralarında kiracı aleyhine aşırı ağır bir koşul olduğundan ve yasal koşulları sağlamadığından geçersiz sayılmaktadır.",
+     "dayanak": [
+      "TBK 346",
+      "TBK 315"
+     ],
+     "oneri": "Muacceliyet şartı tamamen çıkarılmalı, temerrüt durumunda yasal ihtar süreleri ve tahliye prosedürleri işletilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Elektrik, su, doğalgaz ve internet faturaları kiracıya aittir.",
+     "karar": "uygun",
+     "alinti": "Elektrik, su, doğalgaz ve internet faturaları kiracıya aittir.",
+     "gerekce": "Yan giderlerin kiracı tarafından karşılanması yasalara uygundur.",
+     "dayanak": [
+      "TBK 314"
+     ],
+     "oneri": "Maddenin mevcut haliyle kalmasında sakınca yoktur.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı, işbu sözleşmeyi imzalarken 31.01.2028 tarihinde daireyi boşaltacağını da kabul ve taahhüt etmiştir.",
+     "karar": "gecersiz",
+     "alinti": "Kiracı, işbu sözleşmeyi imzalarken 31.01.2028 tarihinde daireyi boşaltacağını da kabul ve taahhüt etmiştir.",
+     "gerekce": "Kira sözleşmesi yapılırken alınan boş tarihli tahliye taahhütnameleri veya sözleşmeye konulan tahliye taahhütleri geçersizdir. Taahhüdün kira sözleşmesinden ayrı bir tarihte ve iradi olarak verilmesi gerekir.",
+     "dayanak": [
+      "TBK 352"
+     ],
+     "oneri": "Bu madde sözleşmeden tamamen çıkarılmalı; tahliye taahhüdü gerekiyorsa sözleşme imzalandıktan sonraki bir tarihte ayrı bir belge olarak düzenlenmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı, kiraya verenin yazılı izni olmadan daireyi veya bir odasını başkasına kiraya veremez.",
+     "karar": "uygun",
+     "alinti": "Kiracı, kiraya verenin yazılı izni olmadan daireyi veya bir odasını başkasına kiraya veremez.",
+     "gerekce": "Konut kiralarında kiracının alt kiraya vermesi veya kullanım hakkını devretmesi kiraya verenin yazılı rızasına bağlıdır.",
+     "dayanak": [
+      "TBK 322"
+     ],
+     "oneri": "Maddenin mevcut haliyle kalmasında sakınca yoktur.",
+     "uyarilar": []
+    },
+    {
+     "no": 10,
+     "metin": "Kiraya veren, yedek anahtarı ile dilediği zaman haber vermeksizin daireye girip kontrol yapabilir.",
+     "karar": "gecersiz",
+     "alinti": "Kiraya veren, yedek anahtarı ile dilediği zaman haber vermeksizin daireye girip kontrol yapabilir.",
+     "gerekce": "Bu hüküm konut dokunulmazlığını ihlal eder ve kiracının huzur ve sükûnunu bozduğu için hukuka aykırıdır. Kiraya veren ancak haklı bir sebebe dayanarak ve önceden haber vererek uygun bir zamanda inceleme yapabilir.",
+     "dayanak": [
+      "TBK 319",
+      "Anayasa Madde 21"
+     ],
+     "oneri": "Madde, 'Kiraya veren, mutat aralıklarla ve önceden haber vermek suretiyle konutu denetleyebilir' şeklinde düzeltilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 11,
+     "metin": "Kombi, tesisat ve çatı dâhil her türlü büyük onarım masrafı kiracıya aittir, kiraya verenden istenemez.",
+     "karar": "gecersiz",
+     "alinti": "Kombi, tesisat ve çatı dâhil her türlü büyük onarım masrafı kiracıya aittir, kiraya verenden istenemez.",
+     "gerekce": "Kiralanan mülkteki yapısal, esaslı ve büyük onarımlar (çatı, ana tesisat, demirbaşlı kombi değişimi vb.) kanunen kiraya verenin sorumluluğundadır. Bu sorumluluğun kiracıya yüklenmesi konut kiralarında geçersizdir.",
+     "dayanak": [
+      "TBK 305",
+      "TBK 316"
+     ],
+     "oneri": "Madde değiştirilmeli ve büyük/esaslı onarımların kiraya verene, olağan kullanım ve küçük bakım giderlerinin kiracıya ait olduğu belirtilmelidir.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 6.42,
+   "girdi_token": 439,
+   "cikti_token": 1954
+  }
+ ]
+}

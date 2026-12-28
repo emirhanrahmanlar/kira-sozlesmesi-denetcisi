@@ -1,0 +1,89 @@
+{
+ "kod": "f6-ince-farklar",
+ "ad": "İnce farklar",
+ "aciklama": "Sınırda duran maddeler",
+ "giris": "KİRA SÖZLEŞMESİ\nKiraya veren: Tülay Test\nKiracı: Onur Test",
+ "maddeler": [
+  {
+   "no": 1,
+   "metin": "Kiralanan Trabzon'daki 3+1 konuttur.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 2,
+   "metin": "Başlangıç 01.03.2027, süre bir yıldır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 3,
+   "metin": "Kira 21.000 TL'dir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 4,
+   "metin": "Depozito 63.000 TL'dir ve kiracının vadeli tasarruf hesabında, kiraya verenin onayı olmadan çekilmemek üzere tutulur.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 5,
+   "metin": "Kiracı kirayı ödemezse kiraya veren yazılı olarak otuz gün süre verir; bu sürede de ödenmezse sözleşmeyi feshedebilir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 6,
+   "metin": "Kiracı temerrüde düşerse kiraya veren on gün süre verip sözleşmeyi feshedebilir.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 315"
+   ]
+  },
+  {
+   "no": 7,
+   "metin": "Kiraya veren satış için daireyi gezdirmek isterse uygun süre önce kiracıya bildirir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 8,
+   "metin": "Bina dış cephe yenileme ve asansör değişimi bedelleri kiracıdan alınır.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 303",
+    "TBK 301",
+    "TBK 346"
+   ]
+  },
+  {
+   "no": 9,
+   "metin": "Evdeki eşyaların durumu taraflarca bilinmektedir.",
+   "beklenen": [
+    "dikkat"
+   ],
+   "dayanak": [
+    "TBK 334",
+    "TBK 335"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "kod": "f2-tamamen-olagan",
+ "ad": "Olağan sözleşme",
+ "aciklama": "Yanlış alarm ölçümü",
+ "giris": "KONUT KİRA SÖZLEŞMESİ\nKiraya veren: Derya Test\nKiracı: Emre Test",
+ "maddeler": [
+  {
+   "no": 1,
+   "metin": "Kiralanan, Ankara Çankaya'da bulunan 2+1 konuttur.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 2,
+   "metin": "Kira ilişkisi 01.02.2027'de başlar; ilk dönem on iki aydır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 3,
+   "metin": "Kira tutarı ayda 24.000 TL'dir ve ayın ilk haftasında ödenir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 4,
+   "metin": "Güvence bedeli 24.000 TL olup bankada kiracı adına açılacak vadeli hesapta tutulur, iki tarafın onayı olmadan çekilemez.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 5,
+   "metin": "Dönem sonunda uygulanacak artış, kanundaki TÜFE sınırını geçemez.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 6,
+   "metin": "Kiracı kendi tükettiği doğalgaz, su ve elektriğin bedelini öder.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 7,
+   "metin": "Kiracının sorumlu olmadığı arızalar kiraya veren tarafından makul sürede giderilir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 8,
+   "metin": "Kiracı, dairenin tamamını veya bir bölümünü yazılı izin olmadan üçüncü kişilere kullandıramaz.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 9,
+   "metin": "Kiracı sözleşmeyi uzatmak istemezse bitimden en az on beş gün önce yazılı bildirir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  }
+ ]
+}

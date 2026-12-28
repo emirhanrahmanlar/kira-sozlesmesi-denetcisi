@@ -1,0 +1,426 @@
+{
+ "parmak_izi": "623fe04565e030a6",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:43",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 9,
+   "maske": {}
+  },
+  {
+   "tur": "cikarim",
+   "bilgiler": {
+    "kira_sozlesmesi_mi": true,
+    "tur": "konut",
+    "aylik_kira": 24000.0,
+    "para_birimi": "TRY",
+    "depozito": 24000.0,
+    "baslangic_tarihi": "2027-02-01",
+    "sure_ay": 12,
+    "sabit_artis_orani": null
+   }
+  },
+  {
+   "tur": "arac",
+   "hesaplar": [
+    {
+     "arac": "depozito_kontrol",
+     "girdi": {
+      "depozito": 24000,
+      "aylik_kira": 24000
+     },
+     "sonuc": {
+      "kac_aylik": 1.0,
+      "yasal_sinir": 72000,
+      "sinir_asildi": false,
+      "asan_tutar": 0,
+      "dayanak": "TBK 342"
+     }
+    },
+    {
+     "arac": "sure_hesapla",
+     "girdi": {
+      "baslangic_tarihi": "2027-02-01",
+      "sure_ay": 12
+     },
+     "sonuc": {
+      "bitis": "2028-01-31",
+      "ilk_yenileme": "2028-02-01",
+      "kiracinin_son_bildirim_gunu": "2028-01-16",
+      "not": "Kiracı bu tarihe kadar yazılı bildirmezse sözleşme aynı koşullarla bir yıl uzar.",
+      "dayanak": "TBK 347"
+     }
+    },
+    {
+     "arac": "artis_siniri",
+     "girdi": {
+      "yenileme_ay": 2,
+      "yenileme_yil": 2028,
+      "aylik_kira": 24000
+     },
+     "sonuc": {
+      "donem": "2028-02",
+      "oran_aciklandi": false,
+      "dayanak": "TBK 344",
+      "not": "Bu dönemin oranı henüz bilinmiyor. Bilinen son oran 2026-12 için %31.13; yalnızca karşılaştırma içindir."
+     }
+    }
+   ]
+  },
+  {
+   "tur": "getirme",
+   "getirilen": {
+    "1": [
+     "TBK 347",
+     "TBK 349",
+     "TBK 339",
+     "TBK 316"
+    ],
+    "2": [
+     "TBK 344",
+     "TBK 345",
+     "TBK 314",
+     "TBK 323"
+    ],
+    "3": [
+     "TBK 314",
+     "TBK 313"
+    ],
+    "4": [
+     "TBK 342",
+     "TBK 349",
+     "TBK 331",
+     "TBK 313"
+    ],
+    "5": [
+     "TBK 344",
+     "TBK 345",
+     "TBK 354",
+     "TBK 339"
+    ],
+    "6": [
+     "TBK 341",
+     "TBK 305",
+     "TBK 299",
+     "TBK 344"
+    ],
+    "7": [
+     "TBK 318",
+     "TBK 315",
+     "TBK 305",
+     "TBK 323"
+    ],
+    "8": [
+     "TBK 299",
+     "TBK 322",
+     "TBK 321",
+     "TBK 346"
+    ],
+    "9": [
+     "TBK 347",
+     "TBK 315",
+     "TBK 345",
+     "TBK 344"
+    ]
+   },
+   "kaynaklar": [
+    {
+     "id": "TBK 347",
+     "baslik": "Bildirim yoluyla sona erme",
+     "ozet": "Belirli süreli konut ve çatılı işyeri kiralarında kiracı, sürenin bitiminden en az on beş gün önce bildirimde bulunmadıkça sözleşme aynı koşullarla bir yıl uzamış sayılır. Kiraya veren sürenin bitimine dayanarak sözleşmeyi sona erdiremez. On yıllık uzama süresi sonunda, izleyen her uzama yılının bitiminden en az üç ay önce bildirerek sebep göstermeden sona erdirebilir.",
+     "gunluk": "süre bitimi süre sonunda kendiliğinden sona erer çıkmak zorunda yenilenmez uzama bir yıl boşaltır süresi",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 15.63
+    },
+    {
+     "id": "TBK 349",
+     "baslik": "Aile konutu",
+     "ozet": "Aile konutunda kiracı, eşinin açık rızası olmadıkça sözleşmeyi feshedemez. Kiracı olmayan eş bildirimle sözleşmenin tarafı sıfatını kazanmışsa fesih bildirimi ve ihtar iki eşe ayrı ayrı yapılır.",
+     "gunluk": "eş aile konutu evli rıza",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 6.72
+    },
+    {
+     "id": "TBK 339",
+     "baslik": "Konut ve çatılı işyeri hükümlerinin kapsamı",
+     "ozet": "Bu hükümler konut ve çatılı işyeri kiralarında, bunlarla birlikte bırakılan eşya hakkında da uygulanır. Niteliği gereği geçici kullanıma özgülenmiş taşınmazların altı ay ve daha kısa süreli kiralanmasında uygulanmaz.",
+     "gunluk": "eşyalı kiralama yazlık geçici kısa süreli kapsam",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 3.35
+    },
+    {
+     "id": "TBK 316",
+     "baslik": "Özenle kullanma ve komşulara saygı",
+     "ozet": "Kiracı kiralananı özenle kullanmak ve komşulara gerekli saygıyı göstermekle yükümlüdür. Aykırılıkta kiraya veren, konut ve çatılı işyerinde en az otuz gün süre vererek aykırılığın giderilmesini ister. Kasten ağır zarar, süre vermenin yararsız olması veya davranışın çekilmez olması hâlinde derhâl fesih mümkündür.",
+     "gunluk": "özen gürültü komşu apartman kuralları evcil hayvan konut olarak kullanma amaç dışı",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 1.63
+    },
+    {
+     "id": "TBK 344",
+     "baslik": "Kira bedelinin belirlenmesi ve artış sınırı",
+     "ozet": "Yenilenen kira dönemlerinde uygulanacak artış, bir önceki kira yılında tüketici fiyat endeksindeki (TÜFE) on iki aylık ortalamalara göre değişim oranını geçmemek koşuluyla geçerlidir; bir yıldan uzun süreli sözleşmelerde de uygulanır. Anlaşma yoksa hâkim aynı sınırla belirler. Beş yıldan sonra yenilenen dönemde hâkim TÜFE, kiralananın durumu ve emsal kiraları gözeterek belirler. Yabancı para ile kararlaştırılmışsa beş yıl geçmedikçe bedelde değişiklik yapılamaz.",
+     "gunluk": "zam artış oranı tüfe üfe enflasyon yüzde yeni dönem kira artışı rayiç emsal piyasa",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 5.04
+    },
+    {
+     "id": "TBK 345",
+     "baslik": "Kira bedelinin belirlenmesi davası",
+     "ozet": "Kira bedelinin belirlenmesine ilişkin dava her zaman açılabilir. Yeni dönemden en geç otuz gün önce dava açılmış veya artış yazılı bildirilmişse, belirlenen bedel yeni dönemin başından itibaren bağlar.",
+     "gunluk": "kira tespit davası bildirim yeni dönem",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 7.13
+    },
+    {
+     "id": "TBK 314",
+     "baslik": "Ödeme zamanı",
+     "ozet": "Aksine sözleşme ve yerel âdet yoksa kira bedeli ve gerekiyorsa yan giderler her ayın sonunda ve en geç kira süresinin bitiminde ödenir. Taraflar başka bir ödeme günü kararlaştırabilir.",
+     "gunluk": "ödeme günü her ayın beşi ayın ilk günü peşin ödenir vade",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 16.8
+    },
+    {
+     "id": "TBK 323",
+     "baslik": "Kira ilişkisinin devri",
+     "ozet": "Kiracı, kiraya verenin yazılı rızasını almadıkça kira ilişkisini devredemez. İşyeri kiralarında kiraya veren haklı sebep olmadıkça rıza vermekten kaçınamaz. İşyerini devreden kiracı kira sözleşmesinin bitimine kadar ve en fazla iki yıl müteselsilen sorumlu kalır.",
+     "gunluk": "devir işyeri devri dükkan devretme sözleşmenin devri",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 4.62
+    },
+    {
+     "id": "TBK 313",
+     "baslik": "Kira bedelini ödeme borcu",
+     "ozet": "Kiracı, kira bedelini ödemekle yükümlüdür.",
+     "gunluk": "aylık kira bedeli ödeme banka hesabı iban tutar türk lirası",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 5.76
+    },
+    {
+     "id": "TBK 342",
+     "baslik": "Güvence bedeli (depozito)",
+     "ozet": "Kiracıya güvence verme borcu getirilmişse bu güvence üç aylık kira bedelini aşamaz. Para olarak verilecekse kiracı, kiraya verenin onayı olmaksızın çekilmemek üzere vadeli tasarruf hesabına yatırır. Banka güvenceyi iki tarafın rızası, kesinleşmiş icra takibi veya mahkeme kararıyla geri verir. Kiraya veren sözleşme bitiminden sonra üç ay içinde dava veya takip başlattığını bankaya bildirmezse banka kiracının istemiyle güvenceyi geri verir.",
+     "gunluk": "depozito teminat güvence bedeli üç aylık iade edilmez elden senet kapora",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 21.1
+    },
+    {
+     "id": "TBK 331",
+     "baslik": "Önemli sebeple fesih",
+     "ozet": "Taraflardan her biri, kira ilişkisinin devamını kendisi için çekilmez hâle getiren önemli sebeplerle sözleşmeyi yasal fesih bildirim süresine uyarak her zaman feshedebilir. Parasal sonuçları hâkim belirler.",
+     "gunluk": "önemli sebep çekilmez fesih",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 6.26
+    },
+    {
+     "id": "TBK 354",
+     "baslik": "Dava sebeplerinin sınırlılığı",
+     "ozet": "Dava yoluyla kira sözleşmesinin sona erdirilmesine ilişkin hükümler kiracı aleyhine değiştirilemez. Sözleşmeyle kanunda olmayan yeni bir tahliye sebebi yaratılamaz.",
+     "gunluk": "yeni tahliye sebebi dilediği zaman çıkarma sebepsiz fesih ev sahibi isterse",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 6.78
+    },
+    {
+     "id": "TBK 341",
+     "baslik": "Kullanma giderleri",
+     "ozet": "Sözleşmede aksi öngörülmemişse veya aksine yerel âdet yoksa ısınma, aydınlatma ve su gibi kullanma giderlerini kiracı öder. Gideri ödeyen taraf, istenirse belgelerin örneğini diğerine vermek zorundadır.",
+     "gunluk": "elektrik su doğalgaz fatura aidat internet abonelik ısınma",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 16.62
+    },
+    {
+     "id": "TBK 305",
+     "baslik": "Sonradan ortaya çıkan ayıplar",
+     "ozet": "Kiralanan sonradan ayıplı hâle gelirse kiracı ayıbın giderilmesini, bedelden ayıpla orantılı indirim yapılmasını veya zararının giderilmesini isteyebilir. Önemli ayıpta fesih hakkı saklıdır.",
+     "gunluk": "arıza rutubet su kaçağı indirim zarar ayıp onarım",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 4.68
+    },
+    {
+     "id": "TBK 299",
+     "baslik": "Kira sözleşmesinin tanımı",
+     "ozet": "Kiraya veren bir şeyin kullanılmasını kiracıya bırakır, kiracı da karşılığında kararlaştırılan kira bedelini öder.",
+     "gunluk": "kiralanan daire adres taraflar kiraya veren kiracı kullanım",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 7.44
+    },
+    {
+     "id": "TBK 318",
+     "baslik": "Ayıpları bildirme",
+     "ozet": "Kiracı, kendisinin gidermekle yükümlü olmadığı ayıpları kiraya verene gecikmeksizin bildirmekle yükümlüdür; aksi hâlde doğan zarardan sorumludur.",
+     "gunluk": "arıza bildirme haber verme gecikmeden",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 10.33
+    },
+    {
+     "id": "TBK 315",
+     "baslik": "Kiracının temerrüdü",
+     "ozet": "Kiracı muaccel kira bedelini veya yan gideri ödemezse kiraya veren yazılı olarak süre verip bu sürede de ödenmezse feshedeceğini bildirebilir. Süre en az on, konut ve çatılı işyeri kiralarında en az otuz gündür.",
+     "gunluk": "ödemezse gecikirse ihtar otuz gün süre fesih derhal tahliye geç ödeme kira ödenmemesi",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 10.2
+    },
+    {
+     "id": "TBK 322",
+     "baslik": "Alt kira",
+     "ozet": "Kiracı, kiraya verene zarar verecek bir değişikliğe yol açmamak koşuluyla alt kiraya verebilir; konut ve çatılı işyeri kiralarında bunun için kiraya verenin yazılı rızası gerekir.",
+     "gunluk": "alt kira başkasına kiralama devretme oda arkadaşı üçüncü kişi kullandırma",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 6.71
+    },
+    {
+     "id": "TBK 321",
+     "baslik": "Kiracının yenilik ve değişiklikleri",
+     "ozet": "Kiracı, kiraya verenin yazılı rızasıyla yenilik ve değişiklik yapabilir. Yazılı anlaşma yoksa kiraya veren eski hâle getirmeyi, kiracı da değer artışının karşılığını isteyemez.",
+     "gunluk": "duvar yıkma tadilat boya değişiklik kiracı yazılı izin eski hâle getirme",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 6.25
+    },
+    {
+     "id": "TBK 346",
+     "baslik": "Kiracı aleyhine düzenleme yasağı",
+     "ozet": "Kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemez. Özellikle kiranın zamanında ödenmemesi hâlinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmalar geçersizdir.",
+     "gunluk": "muacceliyet kalan kiraların tamamı peşin istenir gecikme cezası günlük ceza cezai şart tazminat ek ödeme",
+     "kaynak": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6098.pdf",
+     "puan": 4.27
+    }
+   ]
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v5",
+   "ozet": "İncelenen konut kira sözleşmesi maddeleri genel olarak kanuna uygun ve dengeli düzenlenmiştir, kiracı aleyhine hukuka aykırı bir hükme rastlanmamıştır.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan, Ankara Çankaya'da bulunan 2+1 konuttur.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralananın adresi ve türü açıkça belirtilmiştir, olağan bir maddedir.",
+     "dayanak": [
+      "TBK 299"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Kira ilişkisi 01.02.2027'de başlar; ilk dönem on iki aydır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira süresinin ve başlangıç tarihinin belirtilmesi kanuna uygundur.",
+     "dayanak": [
+      "TBK 299"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Kira tutarı ayda 24.000 TL'dir ve ayın ilk haftasında ödenir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedelinin tutarı ve ödeme zamanı taraflarca serbestçe kararlaştırılabilir.",
+     "dayanak": [
+      "TBK 314"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Güvence bedeli 24.000 TL olup bankada kiracı adına açılacak vadeli hesapta tutulur, iki tarafın onayı olmadan çekilemez.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Depozito tutarı yasal sınır olan üç aylık kira bedelini aşmamaktadır ve banka güvencesi usulüne uygundur.",
+     "dayanak": [
+      "TBK 342"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Dönem sonunda uygulanacak artış, kanundaki TÜFE sınırını geçemez.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira artışının kanuni TÜFE sınırını geçemeyeceği belirtilmiş olup yasal düzenlemeye uygundur.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı kendi tükettiği doğalgaz, su ve elektriğin bedelini öder.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Isınma, su ve elektrik gibi kullanım giderlerinin kiracı tarafından ödenmesi olağan bir durumdur.",
+     "dayanak": [
+      "TBK 341"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 7,
+     "metin": "Kiracının sorumlu olmadığı arızalar kiraya veren tarafından makul sürede giderilir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiraya verenin ayıpları giderme yükümlülüğü kanuna uygundur.",
+     "dayanak": [
+      "TBK 305"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı, dairenin tamamını veya bir bölümünü yazılı izin olmadan üçüncü kişilere kullandıramaz.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Konut kiralarında alt kira ve kullanım hakkının devri için kiraya verenin yazılı rızası kanunen gereklidir.",
+     "dayanak": [
+      "TBK 322"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    },
+    {
+     "no": 9,
+     "metin": "Kiracı sözleşmeyi uzatmak istemezse bitimden en az on beş gün önce yazılı bildirir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Belirli süreli konut kiralarında kiracının fesih bildirim süresi yasal düzenlemeyle uyumludur.",
+     "dayanak": [
+      "TBK 347"
+     ],
+     "oneri": "",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "cikarim",
+   "sure": 8.0,
+   "girdi_token": 518,
+   "cikti_token": 112
+  },
+  {
+   "adim": "arac",
+   "sure": 0.82,
+   "girdi_token": 680,
+   "cikti_token": 120
+  },
+  {
+   "adim": "degerlendirme",
+   "sure": 3.96,
+   "girdi_token": 3337,
+   "cikti_token": 818
+  }
+ ]
+}

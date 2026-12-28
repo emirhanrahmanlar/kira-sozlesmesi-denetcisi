@@ -1,0 +1,36 @@
+{% extends "taban.html" %}
+{% block icerik %}
+<section id="giris">
+  <h1>Kira sözleşmeni imzalamadan önce kontrol et</h1>
+  <p class="alt">Metni yapıştır. Her madde Türk Borçlar Kanunu ile karşılaştırılır, sorunlu ifadeler sözleşmenin üzerinde işaretlenir.</p>
+  {% if not anahtar %}<p class="not-kutu">API anahtarı tanımlı değil. Örneklerin kayıtlı sonuçlarını açabilirsin; kendi sözleşmen için <code>.env</code> dosyasına <code>GEMINI_API_KEY</code> ekle.</p>{% endif %}
+  <form id="form">
+    <div class="kagit giris-kagit">
+      <label for="metin">Sözleşme metni</label>
+      <textarea id="metin" maxlength="40000" placeholder="Madde 1. Kiralanan..." aria-describedby="gizlilik"></textarea>
+    </div>
+    <div class="eylem">
+      <button class="ana" id="gonder">Sözleşmeyi incele</button>
+      <label class="dugme" for="dosya">PDF, DOCX veya TXT aç</label><input type="file" id="dosya" accept=".pdf,.docx,.txt">
+    </div>
+    <p class="hata" id="hata" role="alert" hidden></p>
+    <p class="ornekler">Örnek aç:
+      {% for o in ornekler %}<button type="button" class="metin-dugme" data-ornek="{{ loop.index0 }}">{{ o.ad }}</button>{% endfor %}</p>
+    <p class="kucuk" id="gizlilik">T.C. kimlik no, IBAN, telefon ve e-posta bu bilgisayarda silinir, sonra metin Google Gemini'ye gönderilir. İsim ve adresleri istersen kendin çıkar; ücretsiz Gemini kullanımında gönderilen metin Google tarafından ürün geliştirmede kullanılabilir.</p>
+  </form>
+</section>
+<section id="ilerleme" hidden aria-live="polite"><h2>İnceleniyor</h2><ol id="adimlar"></ol></section>
+<section id="sonuc" hidden>
+  <div class="sonuc-ust">
+    <h2 id="karar" tabindex="-1"></h2><p id="ozet"></p><p class="kucuk" id="kaynak-bilgi"></p>
+    <div class="eylem"><button class="ana" id="mesaj-yaz">Ev sahibine mesaj yaz</button>
+      <label class="secim"><input type="checkbox" id="suz"> Yalnızca işaretli maddeler</label>
+      <button class="metin-dugme" id="yeni">Başka sözleşme incele</button></div>
+    <div id="mesaj-alani" hidden><label for="mesaj">Mesaj taslağı</label><textarea id="mesaj" rows="9"></textarea><button class="dugme" id="kopyala">Mesajı kopyala</button></div>
+    <p class="hata" id="mesaj-hata" role="alert" hidden></p>
+  </div>
+  <div id="belge"></div>
+  <details id="surec"><summary>Bu sonuç nasıl çıktı?</summary><div id="surec-icerik"></div></details>
+</section>
+{% endblock %}
+{% block betik %}<script id="veri" type="application/json">{{ ornekler|tojson }}</script><script src="/static/uygulama.js"></script>{% endblock %}

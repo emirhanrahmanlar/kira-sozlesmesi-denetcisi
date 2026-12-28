@@ -1,0 +1,88 @@
+{
+ "kod": "f1-aile-dairesi",
+ "ad": "Aile dairesi",
+ "aciklama": "Karma",
+ "giris": "KİRA KONTRATI\nKiraya veren: Orhan Test\nKiracı: Selin Test",
+ "maddeler": [
+  {
+   "no": 1,
+   "metin": "Kiraya verilen yer İzmir Bornova'da bir apartman dairesidir; mesken olarak kullanılacaktır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 2,
+   "metin": "Kontrat 15.01.2027'de başlar ve bir yıl geçerlidir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 3,
+   "metin": "Aylık bedel 26.500 TL olarak belirlenmiştir ve ayın 15'inde havale edilir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 4,
+   "metin": "Teminat olarak 120.000 TL alınmıştır.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 342"
+   ]
+  },
+  {
+   "no": 5,
+   "metin": "Mal sahibi, her yıl başında yeni kirayı çevredeki rayice göre tek başına belirler; kiracı itiraz edemez.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 344",
+    "TBK 343"
+   ]
+  },
+  {
+   "no": 6,
+   "metin": "Aidatın kapıcı ve temizlik gibi kullanıma ilişkin kısmı kiracıya aittir.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 7,
+   "metin": "Mal sahibinin oğlu evlenirse kiracı bir hafta içinde evi boşaltır.",
+   "beklenen": [
+    "gecersiz"
+   ],
+   "dayanak": [
+    "TBK 350",
+    "TBK 354"
+   ]
+  },
+  {
+   "no": 8,
+   "metin": "Kiracı balkonu kapatmak isterse önce mal sahibinin yazılı onayını alır.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  },
+  {
+   "no": 9,
+   "metin": "Musluk contası ve ampul gibi küçük bakım işlerini kiracı yapar.",
+   "beklenen": [
+    "uygun"
+   ],
+   "dayanak": []
+  }
+ ]
+}

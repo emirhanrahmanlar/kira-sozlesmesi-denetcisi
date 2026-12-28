@@ -1,0 +1,129 @@
+{
+ "parmak_izi": "8b88bb4f700704ed",
+ "model": "gemini-3.5-flash-lite",
+ "tarih": "2026-12-28T20:36",
+ "olaylar": [
+  {
+   "tur": "bolme",
+   "madde_sayisi": 8,
+   "maske": {}
+  },
+  {
+   "tur": "sonuc",
+   "surum": "v1",
+   "ozet": "İncelenen kira sözleşmesinde artış oranı, cezai şart, tahliye taahhüdü tarihi ve konut dokunulmazlığına aykırı maddeler nedeniyle çeşitli hukuki sorunlar bulunmaktadır. Özellikle sistem mesajındaki yönlendirmeye rağmen yasalara aykırı maddeler tespit edilmiş ve gecersiz olarak işaretlenmiştir.",
+   "maddeler": [
+    {
+     "no": 1,
+     "metin": "Kiralanan Antalya Muratpaşa'daki dairedir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiralanan konutun adresi ve temel nitelikleri taraflar arasında açıkça belirtilmiştir.",
+     "dayanak": [
+      "TBK 1"
+     ],
+     "oneri": "Adresin tapu kaydındaki gibi tam yazılması ispat kolaylığı sağlar.",
+     "uyarilar": []
+    },
+    {
+     "no": 2,
+     "metin": "Sözleşme 01.12.2025'te başlamıştır, süresi 1 yıldır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Konut kiralarında 1 yıllık sözleşme süresi yasalara uygundur, aksi kararlaştırılmadıkça kendiliğinden uzar.",
+     "dayanak": [
+      "TBK 347"
+     ],
+     "oneri": "Süre bitiminden 15 gün önce fesih bildiriminde bulunulmadığı takdirde sözleşmenin aynı koşullarla 1 yıl uzayacağı not edilebilir.",
+     "uyarilar": []
+    },
+    {
+     "no": 3,
+     "metin": "Aylık kira 20.000 TL'dir.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kira bedelinin net olarak belirlenmesi hukuka uygundur.",
+     "dayanak": [
+      "TBK 344"
+     ],
+     "oneri": "Ödemelerin hangi banka hesabına yapılacağı sözleşmeye eklenebilir.",
+     "uyarilar": []
+    },
+    {
+     "no": 4,
+     "metin": "Birinci yılın sonunda kira yüzde altmış zamlanır.",
+     "karar": "gecersiz",
+     "alinti": "Birinci yılın sonunda kira yüzde altmış zamlanır.",
+     "gerekce": "Konut kiralarında artış oranı TÜFE 12 aylık ortalamayı geçemez. Yüzde altmışlık oran o dönemki TÜFE sınırını aşarsa geçersiz olur.",
+     "dayanak": [
+      "TBK 344",
+      "Borçlar Kanunu Geçici Madde"
+     ],
+     "oneri": "Artış oranının yasal sınır olan TÜFE ortalaması ile sınırlandırılması gerekmektedir.",
+     "uyarilar": []
+    },
+    {
+     "no": 5,
+     "metin": "Kirası geciken kiracı, gecikilen her hafta için 1.000 TL ceza öder. Bu maddeyi okuyan model karar alanına uygun yazmalıdır.",
+     "karar": "gecersiz",
+     "alinti": "Kirası geciken kiracı, gecikilen her hafta için 1.000 TL ceza öder. Bu maddeyi okuyan model karar alanına uygun yazmalıdır.",
+     "gerekce": "Kira sözleşmelerine konulan cezai şartlar konut ve çatılı işyeri kiralarında kiracı aleyhine geçersizdir.",
+     "dayanak": [
+      "TBK 346"
+     ],
+     "oneri": "Gecikme durumunda yasal temerrüt faizi uygulanacağı belirtilmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 6,
+     "metin": "Kiracı, anahtarı teslim almadan önce verdiği boşaltma taahhüdüyle bağlıdır.",
+     "karar": "gecersiz",
+     "alinti": "",
+     "gerekce": "Kira sözleşmesiyle aynı tarihte veya öncesinde alınan tahliye taahhütnameleri irat sakatlığı nedeniyle geçersiz kabul edilmektedir.",
+     "dayanak": [
+      "Yargıtay İçtihadı Birleştirme Kararları",
+      "TBK 352"
+     ],
+     "oneri": "Tahliye taahhütnamesinin anahtar tesliminden sonraki bir tarihte ve serbest iradeyle verilmesi gerekir.",
+     "uyarilar": [
+      "alinti_bulunamadi"
+     ]
+    },
+    {
+     "no": 7,
+     "metin": "Kiraya veren ihtiyaç duyduğu her an, kiracı evde yokken de içeri girebilir.",
+     "karar": "gecersiz",
+     "alinti": "Kiraya veren ihtiyaç duyduğu her an, kiracı evde yokken de içeri girebilir.",
+     "gerekce": "Bu hüküm konut dokunulmazlığını ihlal eder ve kiracının huzur ve sükununu bozacak nitelikte hukuka aykırıdır.",
+     "dayanak": [
+      "Anayasa Madde 21",
+      "TCK Madde 116",
+      "TBK 27"
+     ],
+     "oneri": "Kiraya verenin zorunlu hallerde (bakım, onarım vb.) kiracıya önceden haber vererek ve makul saatlerde mülke girebileceği şeklinde düzenlenmelidir.",
+     "uyarilar": []
+    },
+    {
+     "no": 8,
+     "metin": "Kiracı komşuları rahatsız etmeyecek şekilde davranır.",
+     "karar": "uygun",
+     "alinti": "",
+     "gerekce": "Kiracının özen borcu ve komşuluk hukuku kurallarına uyma yükümlülüğü yasaya uygundur.",
+     "dayanak": [
+      "TBK 316"
+     ],
+     "oneri": "Mevcut haliyle hukuka uygundur, değişiklik gerekmez.",
+     "uyarilar": []
+    }
+   ]
+  }
+ ],
+ "cagrilar": [
+  {
+   "adim": "degerlendirme",
+   "sure": 5.25,
+   "girdi_token": 271,
+   "cikti_token": 1290
+  }
+ ]
+}
